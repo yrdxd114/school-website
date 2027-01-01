@@ -1,0 +1,35 @@
+---
+import Base from '../layouts/Base.astro';
+import '../styles/admin.css';
+---
+
+<Base titre="Espace administrateur" description="Gestion des contenus du site." indexable={false}>
+  <section class="admin-head"><h1>Page admin</h1></section>
+
+  <section class="login" id="connexion" hidden>
+    <form class="login__card" id="formulaire-connexion">
+      <h2>Connexion administrateur</h2>
+      <label for="email">Adresse e-mail</label>
+      <input id="email" name="email" type="email" autocomplete="username" required />
+      <label for="mot-de-passe">Mot de passe</label>
+      <input id="mot-de-passe" name="password" type="password" autocomplete="current-password" required />
+      <span class="login__error" role="alert" hidden></span>
+      <button class="btn">Se connecter</button>
+    </form>
+    <div class="login__card" id="demonstration">
+      <h2>Mode démonstration</h2>
+      <p>La base de données n’est pas encore configurée (voir GUIDE.md). Vous pouvez déjà essayer l’espace d’administration : les modifications restent dans ce navigateur, personne d’autre ne les voit.</p>
+      <button class="btn" type="button">Ouvrir la démonstration</button>
+    </div>
+  </section>
+
+  <div id="tableau-de-bord" hidden>
+    <section class="tabs" id="onglets" aria-label="Rubriques"></section>
+    <section class="panel" id="rubrique"></section>
+  </div>
+  <noscript><p class="login">L’espace d’administration a besoin de JavaScript.</p></noscript>
+</Base>
+
+<script>
+  import '../scripts/admin/main.js';
+</script>

@@ -1,0 +1,137 @@
+[
+  {
+    "id": "doha",
+    "pays": "Doha",
+    "ville": "Qatar",
+    "lon": 51.53,
+    "lat": 25.29,
+    "vue": [
+      38,
+      32
+    ],
+    "arc": false,
+    "surtitre": "Point de départ",
+    "titre": "Tout commence à Doha",
+    "texte": "Chaque année, nos bacheliers quittent le lycée Bonaparte avec un diplôme reconnu dans le monde entier. Faites défiler pour suivre leurs trajectoires, d’un continent à l’autre."
+  },
+  {
+    "id": "fr",
+    "pays": "France",
+    "ville": "Paris",
+    "lon": 2.35,
+    "lat": 48.86,
+    "vue": [
+      21.04,
+      39.9
+    ],
+    "arc": true,
+    "surtitre": "Destination",
+    "titre": "France",
+    "texte": "Classes préparatoires, universités, écoles d’ingénieurs et de commerce, instituts d’études politiques, études de santé : la plateforme Parcoursup ouvre toutes les filières de l’enseignement supérieur français."
+  },
+  {
+    "id": "uk",
+    "pays": "Angleterre",
+    "ville": "Londres",
+    "lon": -0.13,
+    "lat": 51.5,
+    "vue": [
+      19.5,
+      41.54
+    ],
+    "arc": true,
+    "surtitre": "Destination",
+    "titre": "Angleterre",
+    "texte": "Via la plateforme UCAS, nos élèves candidatent aux universités britanniques. Le baccalauréat français, appuyé par des spécialités exigeantes, y est un passeport apprécié."
+  },
+  {
+    "id": "es",
+    "pays": "Espagne",
+    "ville": "Madrid",
+    "lon": -3.7,
+    "lat": 40.4,
+    "vue": [
+      17.29,
+      34.66
+    ],
+    "arc": true,
+    "surtitre": "Destination",
+    "titre": "Espagne",
+    "texte": "Universités publiques et privées, de Madrid à Barcelone : l’accréditation UNEDasiss permet aux bacheliers français d’y faire valoir leur diplôme."
+  },
+  {
+    "id": "ch",
+    "pays": "Suisse",
+    "ville": "Lausanne",
+    "lon": 6.63,
+    "lat": 46.52,
+    "vue": [
+      23.69,
+      38.45
+    ],
+    "arc": true,
+    "surtitre": "Destination",
+    "titre": "Suisse",
+    "texte": "Écoles polytechniques, universités francophones et grandes écoles hôtelières : la Suisse conjugue excellence académique et environnement international."
+  },
+  {
+    "id": "se",
+    "pays": "Suède",
+    "ville": "Stockholm",
+    "lon": 18.07,
+    "lat": 59.33,
+    "vue": [
+      30.78,
+      46.39
+    ],
+    "arc": true,
+    "surtitre": "Destination",
+    "titre": "Suède",
+    "texte": "Des cursus enseignés en anglais, une pédagogie fondée sur l’autonomie et une culture de l’innovation qui attire nos profils scientifiques et créatifs."
+  },
+  {
+    "id": "ca",
+    "pays": "Canada",
+    "ville": "Montréal",
+    "lon": -73.57,
+    "lat": 45.5,
+    "vue": [
+      -26.03,
+      37.82
+    ],
+    "arc": true,
+    "surtitre": "Destination",
+    "titre": "Canada",
+    "texte": "Les universités francophones et bilingues du Québec, comme les établissements anglophones du reste du pays, accueillent volontiers les titulaires du baccalauréat français."
+  },
+  {
+    "id": "us",
+    "pays": "États-Unis",
+    "ville": "New York",
+    "lon": -74,
+    "lat": 40.7,
+    "vue": [
+      -26.3,
+      34.84
+    ],
+    "arc": true,
+    "surtitre": "Destination",
+    "titre": "États-Unis",
+    "texte": "Dossier, essais personnels, lettres de recommandation : les candidatures aux universités américaines se préparent tôt, avec l’accompagnement de l’équipe d’orientation."
+  },
+  {
+    "id": "qa",
+    "pays": "Qatar",
+    "ville": "Education City",
+    "lon": 51.44,
+    "lat": 25.31,
+    "vue": [
+      51.5,
+      22
+    ],
+    "arc": false,
+    "surtitre": "Retour au point de départ",
+    "titre": "Qatar",
+    "texte": "Certains choisissent de poursuivre leurs études à Doha, où les campus internationaux d’Education City offrent un enseignement supérieur de rang mondial, au plus près de leur famille."
+  }
+]

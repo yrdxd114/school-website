@@ -1,0 +1,152 @@
+{
+  "chiffres": [
+    {
+      "valeur": "2 150",
+      "libelle": "Élèves",
+      "note": "Accueillis de la maternelle à la terminale sur un campus de West Bay."
+    },
+    {
+      "valeur": "75",
+      "libelle": "Nationalités",
+      "note": "Une communauté multiculturelle, riche de ses différences."
+    },
+    {
+      "valeur": "6",
+      "libelle": "Langues enseignées",
+      "note": "Un apprentissage renforcé des langues vivantes dès la maternelle."
+    },
+    {
+      "valeur": "99 %",
+      "libelle": "Réussite au brevet",
+      "note": "Un taux d’excellence, reflet de l’exigence et de l’accompagnement de chaque élève."
+    },
+    {
+      "valeur": "99 %",
+      "libelle": "Réussite au baccalauréat",
+      "note": "Une préparation rigoureuse, tournée vers l’enseignement supérieur."
+    }
+  ],
+  "histoire": [
+    {
+      "annee": "1976",
+      "titre": "1976 · Les origines",
+      "texte": "Des Français installés à Doha s’unissent pour offrir à leurs enfants un enseignement en langue française. L’École française de Doha ouvre ses portes et figure dès 1977 dans les accords de coopération éducative franco-qataris."
+    },
+    {
+      "annee": "1987",
+      "titre": "1987 · La reconnaissance",
+      "texte": "L’école acquiert officiellement le statut d’établissement d’enseignement au Qatar, par décret du ministère qatari de l’Éducation."
+    },
+    {
+      "annee": "1994",
+      "titre": "1994 · L’installation à West Bay",
+      "texte": "Devenue trop étroite, l’école s’établit dans de nouveaux bâtiments à West Bay et prend le nom de Lycée français de Doha."
+    },
+    {
+      "annee": "2021",
+      "titre": "2021 · Le campus contemporain",
+      "texte": "Un vaste projet de modernisation s’achève : le lycée dispose désormais d’un campus fonctionnel pouvant accueillir plus de 2 150 élèves."
+    },
+    {
+      "annee": "2026",
+      "titre": "2026 · Le cinquantenaire",
+      "texte": "Le lycée célèbre cette année son cinquantième anniversaire : un demi-siècle d’éducation à la française, d’ouverture au monde et de réussite partagée."
+    }
+  ],
+  "cycles": [
+    {
+      "image": "/images/cycle-maternelle.jpg",
+      "cadrage": "50% 40%",
+      "titre": "École maternelle",
+      "ages": "Âges 3 – 5 ans",
+      "texte": "Les plus jeunes découvrent le monde par le jeu, la manipulation et le langage. Dans un cadre rassurant, ils gagnent en autonomie et en confiance, et s’initient dès le plus jeune âge aux langues vivantes."
+    },
+    {
+      "image": "/images/cycle-elementaire.jpg",
+      "cadrage": "50% 35%",
+      "titre": "École élémentaire",
+      "ages": "Âges 6 – 10 ans, du CP au CM2",
+      "texte": "Lecture, écriture, calcul et curiosité scientifique : les fondamentaux s’acquièrent avec rigueur, dans la bienveillance et le goût de l’effort, aux côtés de l’arabe et de l’anglais."
+    },
+    {
+      "image": "/images/cycle-college.jpg",
+      "cadrage": "50% 30%",
+      "titre": "Collège",
+      "ages": "Âges 11 – 14 ans, de la 6e à la 3e",
+      "texte": "Les savoirs s’approfondissent, l’esprit critique s’affûte et chacun apprend à travailler en autonomie. Le cycle s’achève par le diplôme national du brevet."
+    },
+    {
+      "image": "/images/cycle-lycee.jpg",
+      "cadrage": "50% 20%",
+      "titre": "Lycée",
+      "ages": "Âges 15 – 18 ans, de la 2de à la terminale",
+      "texte": "Des enseignements de spécialité exigeants, un accompagnement personnalisé vers le baccalauréat et une préparation réfléchie à l’enseignement supérieur."
+    }
+  ],
+  "sections": [
+    {
+      "numero": "01",
+      "titre": "Section européenne",
+      "texte": "Un enseignement renforcé d’une langue vivante et d’une discipline dispensée en langue étrangère, pour une maîtrise approfondie et une véritable ouverture européenne."
+    },
+    {
+      "numero": "02",
+      "titre": "Section internationale",
+      "texte": "Un apprentissage renforcé d’une langue et d’une culture étrangères, qui nourrit la double culture et prépare à la mobilité internationale."
+    },
+    {
+      "numero": "03",
+      "titre": "Baccalauréat français international",
+      "texte": "Un parcours exigeant et ouvert sur le monde, qui développe l’esprit critique, l’autonomie et le goût de la recherche personnelle."
+    }
+  ],
+  "specialites": [
+    "Mathématiques",
+    "Sciences de la vie et de la Terre",
+    "Physique-chimie",
+    "Histoire-géographie, géopolitique et sciences politiques",
+    "Sciences économiques et sociales",
+    "Langues, littératures et cultures étrangères",
+    "Numérique et sciences informatiques (NSI)"
+  ],
+  "orientation": [
+    {
+      "libelle": "Conventions universitaires",
+      "texte": "Des conventions conclues avec des universités facilitent l’information, les échanges et l’accès à des cursus en France et à l’international."
+    },
+    {
+      "libelle": "Rencontres avec des professionnels",
+      "texte": "Des professionnels de tous horizons viennent à la rencontre des élèves, qui peuvent les interroger sur leur métier, leur parcours et les formations qui y mènent."
+    },
+    {
+      "libelle": "Conseil en orientation",
+      "texte": "Un accompagnement personnalisé, de la seconde à la terminale, pour bâtir un projet réfléchi, ambitieux et en accord avec les goûts de chacun."
+    }
+  ],
+  "faq": [
+    {
+      "question": "À partir de quel âge peut-on inscrire son enfant ?",
+      "reponse": "Le lycée accueille les élèves de 3 à 18 ans, de la maternelle jusqu’à la fin du cycle secondaire."
+    },
+    {
+      "question": "Quel programme est dispensé ?",
+      "reponse": "L’enseignement est conforme aux programmes, aux objectifs pédagogiques et aux valeurs de l’Éducation nationale ; l’établissement est conventionné par l’AEFE."
+    },
+    {
+      "question": "Quelle place occupent les langues vivantes ?",
+      "reponse": "L’apprentissage des langues est au cœur du projet d’établissement, avec un enseignement renforcé dès la maternelle."
+    },
+    {
+      "question": "Comment accéder à Pronote ?",
+      "reponse": "Contactez le secrétariat du lycée pour obtenir vos identifiants et les modalités d’accès."
+    },
+    {
+      "question": "Où se situe le campus ?",
+      "reponse": "Le lycée est installé à West Bay, sur Al Intisar Street, à Doha."
+    },
+    {
+      "question": "Où trouver les frais de scolarité et la procédure d’inscription ?",
+      "reponse": "Ces informations sont réunies dans la rubrique « Inscriptions » ; le détail des conditions financières est publié sur le site officiel du lycée."
+    }
+  ]
+}

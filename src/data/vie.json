@@ -1,0 +1,209 @@
+{
+  "installations": [
+    {
+      "categorie": "SPORT",
+      "titre": "Deux gymnases",
+      "texte": "Terrains de basket, de volley et de badminton, tables de tennis de table et bien d’autres espaces de jeu.",
+      "image": "/images/lieu-gymnase.jpg",
+      "large": true
+    },
+    {
+      "categorie": "SPORT",
+      "titre": "Salle de sport",
+      "texte": "Un espace dédié à la condition physique et à la pratique sportive.",
+      "image": "/images/lieu-salle-de-sport.jpg",
+      "large": false
+    },
+    {
+      "categorie": "SPORT",
+      "titre": "Piscine",
+      "texte": "Pour apprendre à nager, s’entraîner et compéter.",
+      "image": "/images/lieu-piscine.jpg",
+      "large": true
+    },
+    {
+      "categorie": "SPORT",
+      "titre": "Terrain de football et piste d’athlétisme",
+      "texte": "Un grand terrain de football entouré d’une piste d’athlétisme.",
+      "image": "/images/lieu-terrain.jpg",
+      "large": true
+    },
+    {
+      "categorie": "SPORT",
+      "titre": "Baby-foot et tennis de table",
+      "texte": "Des tables installées dans les cours pour se divertir pendant les récréations.",
+      "image": "/images/lieu-baby-foot.jpg",
+      "large": false
+    },
+    {
+      "categorie": "APPRENTISSAGE",
+      "titre": "Salles de classe équipées",
+      "texte": "Climatisées et dotées d’ordinateurs, de projecteurs et d’équipements modernes.",
+      "image": "/images/lieu-salle-de-classe.jpg",
+      "large": false
+    },
+    {
+      "categorie": "APPRENTISSAGE",
+      "titre": "FabLab",
+      "texte": "Un atelier de fabrication numérique pour concevoir, prototyper et inventer.",
+      "image": null,
+      "large": true
+    },
+    {
+      "categorie": "APPRENTISSAGE",
+      "titre": "Salles de sciences",
+      "texte": "Des salles aménagées pour mener des expériences scientifiques.",
+      "image": null,
+      "large": false
+    },
+    {
+      "categorie": "APPRENTISSAGE",
+      "titre": "Bibliothèque",
+      "texte": "Un lieu calme pour lire, chercher et travailler.",
+      "image": "/images/lieu-bibliotheque.jpg",
+      "large": false
+    },
+    {
+      "categorie": "APPRENTISSAGE",
+      "titre": "Salle informatique",
+      "texte": "Des postes pour la programmation, la recherche et les projets numériques.",
+      "image": "/images/lieu-salle-informatique.jpg",
+      "large": false
+    },
+    {
+      "categorie": "APPRENTISSAGE",
+      "titre": "Auditorium",
+      "texte": "Un grand auditorium pour les conférences, les spectacles et les rencontres de toute la communauté.",
+      "image": "/images/auditorium.webp",
+      "large": true
+    },
+    {
+      "categorie": "APPRENTISSAGE",
+      "titre": "Salle d’art",
+      "texte": "Un atelier lumineux pour dessiner, peindre et laisser libre cours à la créativité.",
+      "image": null,
+      "large": false
+    },
+    {
+      "categorie": "VIE QUOTIDIENNE",
+      "titre": "Infirmerie",
+      "texte": "Une infirmière veille à la santé et au bien-être des élèves.",
+      "image": "/images/lieu-infirmerie.jpg",
+      "large": false
+    },
+    {
+      "categorie": "VIE QUOTIDIENNE",
+      "titre": "Foyer des lycéens",
+      "texte": "Un espace de détente pour souffler entre deux cours.",
+      "image": null,
+      "large": false
+    },
+    {
+      "categorie": "VIE QUOTIDIENNE",
+      "titre": "Cantine",
+      "texte": "Des repas équilibrés et sains pour bien aborder la journée.",
+      "image": null,
+      "large": false
+    }
+  ],
+  "sports": [
+    "Football",
+    "Basketball",
+    "Athlétisme",
+    "Volley-ball",
+    "Badminton",
+    "Natation",
+    "Et bien d’autres"
+  ],
+  "concours": [
+    {
+      "titre": "Tournois d’échecs",
+      "libelle": "Échecs",
+      "texte": "Réflexion, patience et stratégie sur l’échiquier.",
+      "couleur": "#14264B",
+      "photo": "/images/concours-echecs.webp"
+    },
+    {
+      "titre": "MUN",
+      "libelle": "MUN",
+      "texte": "Des simulations de l’ONU pour apprendre le débat et la diplomatie.",
+      "couleur": "#B5271F",
+      "photo": "/images/concours-mun.webp"
+    },
+    {
+      "titre": "CRE@SCHOOL",
+      "libelle": "CRE@SCHOOL",
+      "texte": "Un concours d’innovation pour inventer le monde de demain.",
+      "couleur": "#1F7A8C",
+      "photo": "/images/concours-creaschool.webp"
+    },
+    {
+      "titre": "Olympiades de l’IA et d’informatique",
+      "libelle": "IA et info",
+      "texte": "Des défis d’algorithmique et d’intelligence artificielle.",
+      "couleur": "#9A6B00",
+      "photo": "/images/concours-ia.webp"
+    },
+    {
+      "titre": "Concours de plaidoiries",
+      "libelle": "Plaidoiries",
+      "texte": "L’art de convaincre et de défendre une cause avec éloquence.",
+      "couleur": "#6B2D5C",
+      "photo": "/images/concours-plaidoiries.webp"
+    },
+    {
+      "titre": "Ambassadeur et ambassadrice en herbe",
+      "libelle": "Ambassadeur",
+      "texte": "Un concours d’art oratoire et de débat pour apprendre à convaincre.",
+      "couleur": "#2D4A86",
+      "photo": "/images/concours-ambassadeur.webp"
+    },
+    {
+      "titre": "Compétitions sportives",
+      "libelle": "Sport",
+      "texte": "Des rencontres régulières, en équipe comme en individuel.",
+      "couleur": "#2E7D4F",
+      "photo": "/images/concours-sport.webp"
+    },
+    {
+      "titre": "Concours Castor",
+      "libelle": "Castor",
+      "texte": "Un concours d’informatique et de pensée algorithmique.",
+      "couleur": "#B4520F",
+      "photo": "/images/concours-castor.webp"
+    },
+    {
+      "titre": "Pix",
+      "libelle": "Pix",
+      "texte": "La certification des compétences numériques.",
+      "couleur": "#0E1B38",
+      "photo": "/images/concours-pix.webp"
+    }
+  ],
+  "evenements": [
+    {
+      "titre": "Fête internationale",
+      "texte": "Une célébration des cultures du monde, de la gastronomie aux traditions."
+    },
+    {
+      "titre": "Kermesse",
+      "texte": "Jeux, stands et convivialité pour petits et grands."
+    },
+    {
+      "titre": "Tournoi sportif",
+      "texte": "Des tournois qui gardent la communauté active."
+    },
+    {
+      "titre": "Talent show",
+      "texte": "Sur scène, chacun révèle ses talents."
+    },
+    {
+      "titre": "Ventes de gâteaux",
+      "texte": "Des pâtisseries faites maison, dans une ambiance conviviale."
+    },
+    {
+      "titre": "Concerts",
+      "texte": "Musiciens et chanteurs montent sur scène devant la communauté."
+    }
+  ]
+}

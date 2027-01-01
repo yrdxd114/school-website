@@ -1,0 +1,62 @@
+---
+import Base from '../../layouts/Base.astro';
+import { liens } from '../../config/site.js';
+import '../../styles/media.css';
+---
+
+<Base titre="Club Média · Fréquence Libre" description="Fréquence Libre, la radio et les podcasts du Club Média du Lycée Bonaparte de Doha.">
+  <section class="studio" aria-label="Club Média — Fréquence Libre">
+    <aside class="library">
+      <a class="library__back" href="/vie-au-lycee/#clubs">← Tous les clubs</a>
+      <div class="studio__eyebrow">CLUB MÉDIA <span></span></div>
+      <h2>Tous les<br /><em>épisodes.</em></h2>
+      <p class="library__note" id="note"></p>
+      <label class="library__search">Rechercher un épisode<input id="recherche" type="search" placeholder="Un titre, un sujet…" /></label>
+      <div class="row library__years" id="annees" style="--gap:8px"></div>
+      <p class="library__count" id="nombre" role="status"></p>
+      <div class="library__list" id="episodes"></div>
+    </aside>
+
+    <div class="deck">
+      <div class="deck__eyebrow">LES VOIX DE BONAPARTE</div>
+      <h1>Fréquence <em>Libre</em></h1>
+      <div class="deck__current">
+        <h2 data-episode="title"></h2>
+        <p><span data-episode="duration"></span><span data-episode="date"></span></p>
+      </div>
+      <div class="deck__player" aria-hidden="true">
+        <div class="record" id="disque">
+          <div class="record__label">
+            <span>LYCÉE BONAPARTE · DOHA</span><strong>Fréquence<br /><em>Libre</em></strong><i></i><small id="face"></small>
+          </div>
+        </div>
+        <svg class="deck__arm" viewBox="0 0 180 440"><defs><linearGradient id="metal"><stop stop-color="#423b30"></stop><stop offset=".3" stop-color="#e6d4af"></stop><stop offset=".55" stop-color="#8b7a60"></stop><stop offset=".7" stop-color="#f2dfb9"></stop><stop offset="1" stop-color="#4a4031"></stop></linearGradient></defs><circle cx="120" cy="45" r="33" fill="#141a1f" stroke="#ae9871" stroke-width="2"></circle><circle cx="120" cy="45" r="22" fill="url(#metal)"></circle><path d="M120 45 L115 210 Q116 245 92 275 L52 331" fill="none" stroke="#050b10" stroke-width="19"></path><path d="M120 45 L115 210 Q116 245 92 275 L52 331" fill="none" stroke="url(#metal)" stroke-width="12"></path><g transform="translate(52 330) rotate(35)"><rect x="-15" y="-8" width="30" height="58" rx="4" fill="#191c20" stroke="#94836a"></rect><path d="M-10 50h20v10h-20" fill="#a12d29"></path><circle cy="4" r="3" fill="#c5b08b"></circle></g></svg>
+      </div>
+      <div class="deck__foot"><span>33⅓ / ÉDITION BONAPARTE</span><span>UNE VOIX. DES IDÉES.</span></div>
+      <p class="deck__hint">Un objet à explorer. L’écoute se fait sur Spotify.</p>
+    </div>
+
+    <aside class="details" aria-label="Épisode sélectionné">
+      <div class="studio__eyebrow">ÉPISODE SÉLECTIONNÉ <span></span></div>
+      <div class="details__sleeve">Pochette<img id="pochette" alt="Pochette de l’épisode" hidden /></div>
+      <h2 data-episode="title"></h2>
+      <div class="details__rule"></div>
+      <p data-episode="description"></p>
+      <a class="details__listen" id="ecouter" href={liens.spotify} target="_blank" rel="noopener noreferrer">Écouter sur Spotify <span aria-hidden="true">↗</span></a>
+      <a class="details__all" href={liens.spotify} target="_blank" rel="noopener noreferrer">Tous les épisodes sur Spotify ↗</a>
+    </aside>
+  </section>
+
+  <section class="about">
+    <div><span class="about__eyebrow">DERRIÈRE LES MICROS</span><h2>Prendre la parole.<br /><em>Apprendre à écouter.</em></h2></div>
+    <div class="about__text">
+      <p>Fréquence Libre est le Club Média du Lycée Bonaparte de Doha. Les élèves y découvrent la radio, le journalisme et la communication à travers des podcasts, des interviews, des chroniques et des reportages.</p>
+      <p>Le club participe aussi au journal <em>Le Petit Bonaparte</em> : une autre manière d’écrire, de questionner et de partager la vie du lycée.</p>
+      <a href="https://lycee-bonaparte.fr/le-club-media/" target="_blank" rel="noopener">Découvrir le club sur le site de l’école ↗</a>
+    </div>
+  </section>
+</Base>
+
+<script>
+  import '../../scripts/media.js';
+</script>

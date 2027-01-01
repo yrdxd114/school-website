@@ -1,0 +1,34 @@
+---
+import Base from '../../layouts/Base.astro';
+import clubs from '../../data/clubs.json';
+import '../../styles/club.css';
+
+// Le Club Média a sa propre page : voir media.astro.
+export const getStaticPaths = () => clubs.filter((club) => club.slug !== 'media').map((club) => ({ params: { slug: club.slug }, props: { club } }));
+const { club } = Astro.props;
+---
+
+<Base titre={club.nom} description={club.texte}>
+  <section class="club-hero on-glow">
+    <div class="club-hero__text">
+      <a class="btn btn--ghost club-hero__back" href="/vie-au-lycee/#clubs">← Tous les clubs</a>
+      <span class="script">Club du lycée</span>
+      <h1>{club.nom}</h1>
+      <p>{club.texte}</p>
+    </div>
+    <div class="club-hero__photo"><img src={club.image} alt="" style={`object-fit:${club.cadrage};background:${club.fond}`} /></div>
+  </section>
+
+  <section class="section on-ivory" style="--top:56px;--bottom:88px">
+    <div class="building">
+      <div class="building__icons">
+        <svg width="64" height="64" viewBox="0 0 24 24" stroke="#B5271F" aria-hidden="true"><path d="M14 4l6 6-3 3-6-6z"></path><path d="M12.5 8.5L4 17a2.1 2.1 0 0 0 3 3l8.5-8.5"></path><path d="M9 4.5l3 -2 3 2"></path></svg>
+        <svg width="64" height="64" viewBox="0 0 24 24" stroke="#14264B" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0 5 5l-1.5 1.5 -9.5 9.5a2.1 2.1 0 0 1-3-3l9.5-9.5z"></path><path d="M16 3.5a4 4 0 0 0-2.8 5.3"></path></svg>
+      </div>
+      <h2>Page en construction</h2>
+      <p>La page de ce club est en cours de préparation. Horaires, lieu, déroulement des séances et inscription y seront bientôt présentés.</p>
+      <div class="building__program"><b>Au programme :</b> {club.programme}</div>
+      <a class="btn" href="/contact/">Des questions ? Contactez-nous</a>
+    </div>
+  </section>
+</Base>

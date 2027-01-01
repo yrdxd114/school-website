@@ -1,0 +1,107 @@
+---
+import Base from '../layouts/Base.astro';
+import contenu from '../data/academie.json';
+import '../styles/academie.css';
+
+const { familles, elite, regles } = contenu;
+const documents = [
+  { url: '/documents/academie-calendrier-semestre-1.pdf', image: 'apercu-calendrier-academie.jpg', alt: 'Aperçu du calendrier du semestre 1', titre: 'Calendrier du semestre 1', texte: 'Clubs, jours, horaires et coachs · 13 sept. 2026 – 30 janv. 2027' },
+  { url: '/documents/academie-grille-tarifaire-2026-2027.pdf', image: 'apercu-tarifs-academie.jpg', alt: 'Aperçu de la grille tarifaire', titre: 'Grille tarifaire 2026 – 2027', texte: 'Tarifs par activité et par semestre, en QAR' },
+];
+const liensDocuments = [
+  ['Grille tarifaire ↗', documents[1].url],
+  ['Calendrier du semestre 1 ↗', documents[0].url],
+  ['Certificat médical ↗', 'https://lycee-bonaparte.fr/wp-content/uploads/2026/07/Certificat-medical-2026-2027.pdf'],
+  ['Règlement intérieur ↗', 'https://lycee-bonaparte.fr/wp-content/uploads/2026/06/Reglement-interieur-de-lAcademie-Bonaparte-2026-2027.pdf'],
+];
+---
+
+<Base titre="Académie Bonaparte" description="Sport, arts, technologie, culture et musique : les activités de l’Académie Bonaparte, horaires, coachs et tarifs.">
+  <section class="academy-hero">
+    <div class="stack" style="--gap:14px;max-width:760px">
+      <a class="btn btn--ghost academy-hero__back" href="/vie-au-lycee/#academie">← Vie au lycée</a>
+      <span class="script script--rose">Développer les talents, révéler les passions</span>
+      <h1 class="hero-title" style="--fs:66px">Académie Bonaparte</h1>
+      <p>Sport, arts, technologie, culture et musique : une trentaine d’activités encadrées par des coachs professionnels, pour les élèves comme pour les adultes. Choisissez une famille d’activités, puis touchez une icône.</p>
+    </div>
+    <div class="row" id="familles">
+      {familles.map((famille, i) => <button class="pill family" type="button" data-family={famille} aria-pressed={String(i === 0)}>{famille} <span></span></button>)}
+    </div>
+    <div class="orbit" id="activites">
+      <div class="orbit__stage">
+        <div class="orbit__ring"></div>
+        <div class="orbit__logo"><img src="/images/logo-academie.jpg" alt="Logo de l’Académie Bonaparte" /></div>
+        <div id="icones"></div>
+      </div>
+      <div class="orbit__panel" id="fiche" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section class="elite on-ivory">
+    <div class="elite__text">
+      <span class="script" style="--fs:32px">l’excellence sportive</span>
+      <h2 class="title" style="--fs:46px">Les Groupes Élite</h2>
+      <p>Une section de l’Académie dédiée à la préparation et à la participation aux compétitions. Les meilleurs élèves du lycée y sont sélectionnés par les coachs de chaque discipline, selon leurs performances, pour représenter le lycée Bonaparte lors des compétitions externes.</p>
+      <p>L’inscription est indépendante des clubs classiques : il n’est pas nécessaire d’être inscrit au club de la même discipline.</p>
+      <div class="row tags"><span class="tag tag--navy">Football : 400 QAR · 8 séances par semestre</span><span class="tag">1 séance toutes les deux semaines</span><span class="tag">Test de niveau obligatoire</span></div>
+    </div>
+    <div class="elite__groups">
+      <div class="group">
+        <b>Football · 2026 – 2027</b>
+        {elite.map(({ categorie, coach }) => <div class="group__row"><span>{categorie}</span><span>{coach}</span></div>)}
+      </div>
+      <div class="group">
+        <b>Basketball · 2026 – 2027</b>
+        <div class="group__row"><span>U16 · U18</span><span>M. Slim Rajhi</span></div>
+      </div>
+      <div class="trial">
+        <b>Épreuves de sélection : fin septembre 2026</b>
+        <p>L’inscription aux épreuves se fait en ligne, via le formulaire de sélection.</p>
+        <button class="btn" type="button" data-simulation="le formulaire de sélection">Formulaire de sélection ↗</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section on-sand" style="--bottom:40px">
+    <div class="titled-line" style="margin-bottom:26px"><h2 class="title" style="--fs:42px">Bon à savoir</h2><span class="script" style="--fs:28px">avant de s’inscrire</span></div>
+    <div class="grid" style="--col:260px">
+      {regles.map((regle, i) => <div class="rule"><span>{String(i + 1).padStart(2, '0')}</span><p>{regle}</p></div>)}
+    </div>
+  </section>
+
+  <section class="enrol on-sand">
+    <div class="enrol__card">
+      <b>Inscription et documents</b>
+      <div class="row">
+        <button class="btn" type="button" data-simulation="Eduka">S’inscrire sur Eduka →</button>
+        {liensDocuments.map(([libelle, url]) => <a class="btn btn--white" href={url} target="_blank" rel="noopener">{libelle}</a>)}
+      </div>
+      <p>Semestre 1 : du 13 septembre 2026 au 30 janvier 2027. Tarifs exprimés en QAR.</p>
+    </div>
+    <div class="director">
+      <img src="/images/directeur-academie.webp" alt="M. Safouan Chaabouni, directeur de l’Académie Bonaparte" loading="lazy" />
+      <div>
+        <span class="director__role">DIRECTEUR DE L’ACADÉMIE</span>
+        <b>M. Safouan Chaabouni</b>
+        <a href="mailto:academie@lycee-bonaparte.fr">academie@lycee-bonaparte.fr</a>
+        <span class="director__phone">4496 0337 · 4496 0338</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section on-ivory stack" style="--top:64px;--bottom:80px;--gap:24px">
+    <div class="titled-line"><h2 class="title" style="--fs:42px">Documents de l’Académie</h2><span class="script" style="--fs:28px">2026 – 2027</span></div>
+    <div class="row" style="--gap:24px">
+      {documents.map(({ url, image, alt, titre, texte }) => (
+        <a class="doc" href={url} target="_blank" rel="noopener">
+          <div class="doc__preview"><img src={`/images/${image}`} alt={alt} loading="lazy" /></div>
+          <div class="doc__info"><span><b>{titre}</b><small>{texte}</small></span><span class="doc__open">Ouvrir le PDF ↗</span></div>
+        </a>
+      ))}
+    </div>
+  </section>
+</Base>
+
+<script>
+  import '../scripts/academie.js';
+</script>

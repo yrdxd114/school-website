@@ -1,0 +1,11 @@
+---
+// Bandeau défilant rouge. Le contenu est doublé pour une boucle sans coupure.
+const { items, espace = 40, marge = 20 } = Astro.props;
+---
+
+<div class="marquee" style={`--space:${espace}px;padding-block:${marge}px`}>
+  <div class="marquee__track">
+    {items.map((item) => <span>{item}</span>)}
+    {items.map((item) => <span aria-hidden="true">{item}</span>)}
+  </div>
+</div>

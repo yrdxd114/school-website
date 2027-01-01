@@ -1,0 +1,98 @@
+/* ---------- Ouverture ---------- */
+.team-hero { position: relative; isolation: isolate; overflow: hidden; display: flex; flex-direction: column; gap: 20px; padding: 120px var(--gutter); background: var(--navy); color: #fff; }
+.team-hero__photo { position: absolute; inset: 0; z-index: -1; }
+.team-hero__photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 35%; }
+.team-hero__photo::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(14, 27, 56, .94) 25%, rgba(14, 27, 56, .55)); }
+.team-hero h1 { max-width: 860px; font-size: clamp(36px, 7vw, 64px); line-height: 1.03; letter-spacing: -.025em; }
+.team-hero p { max-width: 760px; font-family: var(--serif); font-size: clamp(20px, 3.4vw, 26px); line-height: 1.4; color: var(--on-navy); }
+.team-hero__count, .team-hero__link { border-radius: 999px; font-size: 15px; }
+.team-hero__count { padding: 12px 20px; background: #fff; color: var(--navy); font-weight: 700; }
+.team-hero__link { padding: 11px 20px; border: 1.5px solid #fff; color: #fff; font-weight: 600; text-decoration: none; }
+.team-hero__link:hover { background: #fff; color: var(--navy); }
+@media (max-width: 640px) { .team-hero { padding-block: 72px; } }
+
+/* ---------- Personnes ---------- */
+.leader { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 28px 20px; text-align: center; }
+.leader img { width: 112px; height: 112px; object-fit: cover; object-position: 50% 25%; border-radius: 50%; }
+.leader b { font-family: var(--serif); font-weight: 500; font-size: 21px; color: var(--navy); }
+.leader span { font-size: 14px; line-height: 1.5; color: var(--ink-soft); }
+.member { display: flex; gap: 14px; align-items: center; padding: 16px 18px; }
+.member div { display: flex; flex-direction: column; gap: 3px; }
+.member b { font-size: 16px; color: var(--navy); }
+.member div span { font-size: 13px; line-height: 1.45; color: var(--ink-soft); }
+.avatar { --size: 52px; flex: 0 0 var(--size); width: var(--size); height: var(--size); display: flex; align-items: center; justify-content: center; border-radius: 50%; background: var(--navy); color: #fff; font-family: var(--serif); font-size: 19px; }
+.member:nth-child(4n + 2) .avatar { background: var(--red); }
+.member:nth-child(4n + 3) .avatar { background: var(--blue); }
+.member:nth-child(4n) .avatar { background: var(--navy-dark); }
+.member--large { gap: 16px; padding: 20px; }
+.member--large .avatar { --size: 56px; font-size: 20px; }
+.member--large b { font-family: var(--serif); font-weight: 500; font-size: 20px; }
+.member--large div span { font-size: 14px; line-height: 1.5; }
+.team-more { align-self: center; padding: 15px 30px; font-size: 16px; }
+
+/* ---------- Roue des disciplines ---------- */
+.teachers { display: flex; flex-direction: column; gap: 32px; overflow: hidden; padding: 72px 0 80px; }
+.teachers__head { padding: 0 var(--gutter); }
+.teachers__body { display: flex; flex-wrap: wrap; align-items: center; gap: 24px 48px; }
+.dial { flex: 0 0 500px; position: relative; max-width: 100%; height: 640px; }
+.dial__wheel { position: absolute; left: -170px; top: 0; width: 640px; height: 640px; }
+.dial__disc { position: absolute; inset: 0; border: 2px solid #d9d4c7; border-radius: 50%; background: #fff; box-shadow: 0 30px 70px -30px rgba(20, 38, 75, .45); }
+.dial__ring { position: absolute; inset: 0; border-radius: 50%; transition: transform .7s var(--ease); }
+.dial__item {
+  position: absolute; left: 50%; top: 50%; padding: 9px 13px; border: 1.5px solid #d9d4c7; border-radius: 999px;
+  background: var(--linen); color: var(--navy); font-size: 13px; font-weight: 700; white-space: nowrap;
+  transform: translate(-50%, -50%) rotate(var(--angle)) translateX(250px) rotate(var(--upright)) !important;
+  transition: transform .7s var(--ease), background .3s;
+}
+.dial__item[aria-pressed='true'] { padding: 11px 18px; border-color: var(--red); background: var(--red); color: #fff; font-size: 15px; }
+.dial__hub { position: absolute; left: 50%; top: 50%; box-sizing: border-box; width: 230px; height: 230px; margin: -115px 0 0 -115px; padding: 24px; display: flex; flex-direction: column; align-items: center; justify-content: center; border-radius: 50%; background: var(--navy); color: #fff; text-align: center; box-shadow: inset 0 0 0 8px var(--blue); }
+.dial__hub b { font-family: var(--serif); font-weight: 500; font-size: 25px; line-height: 1.15; }
+.dial__pointer { position: absolute; right: -8px; top: 50%; width: 0; height: 0; margin-top: -20px; border: 20px solid transparent; border-right: 30px solid var(--red); border-left: 0; }
+.teachers__panel { flex: 1 1 420px; min-width: 0; padding-right: var(--gutter); }
+.teachers__card { display: flex; flex-direction: column; gap: 18px; padding: 32px; border-radius: 16px; background: #fff; }
+.teachers__card h3 { font-size: clamp(27px, 5vw, 34px); color: var(--navy); }
+.teachers__card h3 small { font-family: var(--sans); font-size: 15px; color: var(--ink-soft); }
+.teachers__note { font-size: 13px; color: var(--ink-soft); }
+.teacher { padding: 10px 18px; border: 0; border-radius: 999px; background: var(--sand); color: var(--navy); font-size: 15px; font-weight: 600; }
+.teacher--lead { background: var(--navy); color: #fff; }
+.teacher[aria-pressed='true'] { box-shadow: 0 0 0 3px #fff, 0 0 0 6px var(--red); }
+#professeur:empty { display: none; }
+.profile { display: flex; flex-wrap: wrap; gap: 20px; align-items: center; padding: 20px; border-radius: 16px; background: var(--linen); }
+.profile__photo { box-sizing: content-box; flex: 0 0 104px; width: 104px; height: 104px; object-fit: cover; border: 3px solid #fff; border-radius: 50%; box-shadow: 0 8px 20px -10px rgba(20, 38, 75, .6); }
+.profile__empty { flex: 0 0 104px; width: 104px; height: 104px; display: flex; align-items: center; justify-content: center; border: 2px dashed #8fa0c4; border-radius: 50%; background: var(--on-navy); color: #5f719a; font-family: var(--serif); font-size: 34px; }
+.profile__text { flex: 1 1 220px; display: flex; flex-direction: column; gap: 6px; }
+.profile__text b { font-family: var(--serif); font-weight: 500; font-size: 26px; color: var(--navy); }
+.profile__text > span { font-size: 14px; color: var(--ink-soft); }
+.linkedin { align-self: flex-start; display: flex; align-items: center; gap: 10px; margin-top: 6px; padding: 12px 20px; border-radius: 999px; background: #0a66c2; color: #fff; font-size: 15px; font-weight: 600; text-decoration: none; }
+.linkedin:hover { color: #fff; filter: brightness(1.1); }
+.profile .linkedin i { padding: 1px 5px; border-radius: 4px; background: #fff; color: #0a66c2; font-size: 13px; font-style: normal; font-weight: 700; }
+
+@media (max-width: 1100px) {
+  .teachers__panel { padding-left: var(--gutter); }
+  .dial { flex-basis: 100%; }
+}
+/* Mobile : la roue garde ses proportions, réduite et coupée par le bord gauche. */
+@media (max-width: 640px) {
+  .dial { height: 480px; }
+  .dial__wheel { left: auto; right: 26px; transform: scale(.75); transform-origin: 100% 0; }
+  .teachers__card { padding: 24px 20px; }
+}
+
+/* ---------- Vie scolaire ---------- */
+.school-life { display: flex; flex-wrap: wrap; gap: 48px; padding: 80px var(--gutter); }
+.school-life__text { flex: 1 1 min(100%, 440px); min-width: 0; display: flex; flex-direction: column; gap: 18px; }
+.school-life__people { flex: 1 1 min(100%, 360px); min-width: 0; display: flex; flex-direction: column; justify-content: center; gap: 14px; }
+.duty { padding: 16px 18px; border-left: 4px solid var(--red); border-radius: 10px; background: #fff; font-size: 15px; line-height: 1.6; color: var(--ink-mid); }
+.voice { display: flex; flex-direction: column; gap: 12px; padding: 34px; border-radius: 16px; }
+.voice p { font-size: 16px; line-height: 1.7; }
+.voice--navy { background: var(--navy); }
+.voice--navy p { color: var(--on-navy); }
+.voice--rose { background: var(--rose-soft); }
+.voice--rose p { color: var(--ink-mid); }
+@media (max-width: 640px) { .voice { padding: 26px 22px; } }
+
+/* ---------- Organigramme ---------- */
+.org__official { letter-spacing: 0; font-size: 26px; color: var(--navy); }
+.org__image { overflow-x: auto; padding: 16px; border-radius: 16px; background: #fff; }
+.org__image img { display: block; width: 100%; min-width: 900px; height: auto; }
+.org__link { align-self: flex-start; font-weight: 700; }

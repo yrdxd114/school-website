@@ -1,0 +1,1086 @@
+{
+  "jobs": [
+    {
+      "title": "Professeur de mathématiques",
+      "openings": "1",
+      "contract": "CDD",
+      "deadline": "15 décembre 2026",
+      "description_url": "",
+      "apply_url": "",
+      "position": 0
+    },
+    {
+      "title": "Assistant d’éducation (AED)",
+      "openings": "2",
+      "contract": "CDI",
+      "deadline": "10 janvier 2027",
+      "description_url": "",
+      "apply_url": "",
+      "position": 1
+    },
+    {
+      "title": "Professeur des écoles",
+      "openings": "1",
+      "contract": "CDD",
+      "deadline": "31 janvier 2027",
+      "description_url": "",
+      "apply_url": "",
+      "position": 2
+    }
+  ],
+  "news": [
+    {
+      "title": "Cinquante ans d’éducation à la française à Doha",
+      "summary": "Le lycée Bonaparte célèbre cette année son cinquantième anniversaire.",
+      "body": "Depuis cinq décennies, le lycée Bonaparte forme à Doha des générations d’élèves dans l’exigence et l’ouverture.\n\nTout au long de l’année, cérémonies, expositions et rencontres rythmeront cet anniversaire.",
+      "link": "",
+      "link_label": "En savoir plus",
+      "image": "/images/eleves-terrain.webp",
+      "position": 0
+    },
+    {
+      "title": "Les carnets de voyage 2025 – 2026",
+      "summary": "Chine, Grèce, Alpes : revivez les voyages scolaires de l’année.",
+      "body": "Les élèves ont sillonné le monde : Suzhou, Athènes, les Gets. Retrouvez leurs récits dans la rubrique Voyages scolaires.",
+      "link": "",
+      "link_label": "Lire les carnets",
+      "image": "/images/academie-champions.jpg",
+      "position": 1
+    },
+    {
+      "title": "Nous recrutons",
+      "summary": "Plusieurs postes sont ouverts à la rentrée.",
+      "body": "L’établissement recherche de nouveaux talents pour rejoindre sa communauté éducative. Consultez les fiches de poste et postulez avant la date limite.",
+      "link": "/recrutement/",
+      "link_label": "Voir les postes ouverts",
+      "image": "/images/facade.webp",
+      "position": 2
+    }
+  ],
+  "albums": [
+    {
+      "title": "Chine",
+      "place": "Suzhou",
+      "group_name": "Groupe Élite U18",
+      "theme": "ISF School World Cup",
+      "year": "2026",
+      "description": "Le groupe Élite U18 participe à l’ISF School World Cup à Suzhou, en Chine.",
+      "illustration": 0,
+      "cover": "",
+      "position": 0
+    },
+    {
+      "title": "Les Gets",
+      "place": "Alpes · France",
+      "group_name": "Les 4ᵉ",
+      "theme": "Classe de neige",
+      "year": "2026",
+      "description": "Les élèves de 4ᵉ partent au ski dans les Alpes, aux Gets, pour leur classe de neige.",
+      "illustration": 1,
+      "cover": "",
+      "position": 1
+    },
+    {
+      "title": "Grèce",
+      "place": "Athènes",
+      "group_name": "Les 6ᵉ",
+      "theme": "Voyage à Athènes",
+      "year": "2026",
+      "description": "Les élèves de 6ᵉ partent à Athènes, en Grèce.",
+      "illustration": 2,
+      "cover": "",
+      "position": 2
+    },
+    {
+      "title": "États-Unis",
+      "place": "NASA",
+      "group_name": "1ʳᵉ et terminale · Spécialité physique",
+      "theme": "Explorer l’espace",
+      "year": "2025",
+      "description": "Les élèves de première et de terminale en spécialité physique explorent la NASA aux États-Unis.",
+      "illustration": 3,
+      "cover": "",
+      "position": 3
+    },
+    {
+      "title": "Afrique du Sud",
+      "place": "Faune & flore",
+      "group_name": "1ʳᵉ et terminale · Spécialité SVT",
+      "theme": "Explorer le vivant",
+      "year": "2025",
+      "description": "Les élèves de première et de terminale en spécialité SVT partent en Afrique du Sud pour explorer la faune et la flore.",
+      "illustration": 4,
+      "cover": "",
+      "position": 4
+    },
+    {
+      "title": "Oman",
+      "place": "Muscat",
+      "group_name": "Académie Bonaparte · Football",
+      "theme": "MIUC",
+      "year": "2025",
+      "description": "L’Académie Bonaparte emmène ses footballeurs à Muscat, à Oman, pour la MIUC.",
+      "illustration": 5,
+      "cover": "",
+      "position": 5
+    },
+    {
+      "title": "Classe de neige",
+      "place": "Alpes",
+      "group_name": "Voyage scolaire",
+      "theme": "Classe de neige",
+      "year": "2025",
+      "description": "Une classe de neige figure également parmi les voyages de 2025. Le lieu précis et le groupe restent à compléter.",
+      "illustration": 1,
+      "cover": "",
+      "position": 6
+    },
+    {
+      "title": "Grèce",
+      "place": "Athènes",
+      "group_name": "Voyage scolaire",
+      "theme": "Voyage en Grèce",
+      "year": "2025",
+      "description": "Le voyage en Grèce, à Athènes, fait également partie des voyages de 2025. Le groupe et les dates précises restent à compléter.",
+      "illustration": 2,
+      "cover": "",
+      "position": 7
+    }
+  ],
+  "episodes": [
+    {
+      "title": "SPÉCIAL MUSIQUE !",
+      "published_on": "2026-10-01",
+      "duration": "10:34",
+      "spotify_url": "https://open.spotify.com/episode/4kFBrTU8CJZFMDfqmHJOW2",
+      "cover": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8aab3f79ba5abe22a50b90c00f",
+      "description": "",
+      "position": 0
+    },
+    {
+      "title": "UNIVERS FOOTBALL",
+      "published_on": "2026-09-28",
+      "duration": "19:18",
+      "spotify_url": "https://open.spotify.com/episode/4YK6XtGwHLdjqtWH3ojhaF",
+      "cover": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8aa42ebd6a965879baf9666ac8",
+      "description": "",
+      "position": 1
+    },
+    {
+      "title": "JEAN-CLAUDE HAGE",
+      "published_on": "2026-09-24",
+      "duration": "21:27",
+      "spotify_url": "https://open.spotify.com/episode/5pXAc0bNLxBaqFUgm9PvSw",
+      "cover": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a7b5afe7f7768e3c6819732bb",
+      "description": "",
+      "position": 2
+    },
+    {
+      "title": "BRAHIM NOUGOUM",
+      "published_on": "2026-09-17",
+      "duration": "15:29",
+      "spotify_url": "https://open.spotify.com/episode/3c3jHpxgRAIuDNKLmbYQPt",
+      "cover": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a6655902753d0e690370d9daa",
+      "description": "",
+      "position": 3
+    },
+    {
+      "title": "JERÔME DEGRAVE",
+      "published_on": "2026-06-25",
+      "duration": "23:27",
+      "spotify_url": "https://open.spotify.com/episode/5rcJ41MdkPT7yYSsXvH8AO",
+      "cover": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a7bccb1511b0716b007984d96",
+      "description": "",
+      "position": 4
+    },
+    {
+      "title": "KIRIL KERIAKOS",
+      "published_on": "2026-06-14",
+      "duration": "19:59",
+      "spotify_url": "https://open.spotify.com/episode/4iR2RtEHG2kbN1f96r08YT",
+      "cover": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a8d4c28e48b85a9ea86e1b5d9",
+      "description": "",
+      "position": 5
+    },
+    {
+      "title": "AHMAD EL DANDACHI",
+      "published_on": "2026-06-11",
+      "duration": "24:41",
+      "spotify_url": "https://open.spotify.com/episode/27cuzOCwnmyxIcidip0Fts",
+      "cover": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a43aef0403ec7f9abf5b8e40d",
+      "description": "",
+      "position": 6
+    },
+    {
+      "title": "Le Goncourt des Lycéens",
+      "published_on": "2026-05-23",
+      "duration": "10:21",
+      "spotify_url": "https://open.spotify.com/episode/52w0CuGsd8Bp7RRzL6YVGr",
+      "cover": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a5734e4e96664cbe9f002ab37",
+      "description": "",
+      "position": 7
+    },
+    {
+      "title": "Talents Épisode #5",
+      "published_on": "2026-05-14",
+      "duration": "9:36",
+      "spotify_url": "https://open.spotify.com/episode/4oBVeYSJojl5rfT3LjU421",
+      "cover": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8acb36a58255c5e8e23d430666",
+      "description": "",
+      "position": 8
+    },
+    {
+      "title": "Talents Épisode #4",
+      "published_on": "2026-04-29",
+      "duration": "7:55",
+      "spotify_url": "https://open.spotify.com/episode/4Jok3wBLHAmnzMnhJyGTnx",
+      "cover": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8ae59b2c5735b1e04359005d2e",
+      "description": "",
+      "position": 9
+    },
+    {
+      "title": "Talents Épisode #3",
+      "published_on": "2026-04-29",
+      "duration": "8:23",
+      "spotify_url": "https://open.spotify.com/episode/404I2oFCDFMu5IBdEbE8ah",
+      "cover": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a058ebe54fa2402f7234339a9",
+      "description": "",
+      "position": 10
+    },
+    {
+      "title": "Talents Épisode #2",
+      "published_on": "2026-04-15",
+      "duration": "5:45",
+      "spotify_url": "https://open.spotify.com/episode/213aOc56HR4PTaAHjFjEaN",
+      "cover": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8acceecd81cbbc9730d45c08e5",
+      "description": "",
+      "position": 11
+    }
+  ],
+  "disciplines": [
+    {
+      "name": "Anglais",
+      "short_name": "Anglais",
+      "people": [
+        {
+          "name": "Jacqueline Alele-Schwartz",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Meriem Bouchiba",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Mehdi Bounneni",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Pascale Degrave",
+          "coord": true,
+          "linkedin": ""
+        },
+        {
+          "name": "Sandrine Hage",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Sophie Quillet",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Faryal Rawat",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Alan Sandy (SI)",
+          "coord": false,
+          "linkedin": ""
+        }
+      ],
+      "position": 0
+    },
+    {
+      "name": "Arabe",
+      "short_name": "Arabe",
+      "people": [
+        {
+          "name": "Meriem Ellabib",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Isabelle Gilles",
+          "coord": true,
+          "linkedin": ""
+        },
+        {
+          "name": "Abderrazak Guirat",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Marguerite Malla",
+          "coord": false,
+          "linkedin": ""
+        }
+      ],
+      "position": 1
+    },
+    {
+      "name": "Arts plastiques",
+      "short_name": "Arts plast.",
+      "people": [
+        {
+          "name": "Solange Ahdab",
+          "coord": false,
+          "linkedin": ""
+        }
+      ],
+      "position": 2
+    },
+    {
+      "name": "EPS",
+      "short_name": "EPS",
+      "people": [
+        {
+          "name": "Enzo Belloteau",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Fabien Escomel",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Benjamin Luquiau",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Guillaume Hannus",
+          "coord": true,
+          "linkedin": ""
+        },
+        {
+          "name": "Slim Rahji",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Claudine Ruiz",
+          "coord": false,
+          "linkedin": ""
+        }
+      ],
+      "position": 3
+    },
+    {
+      "name": "Espagnol",
+      "short_name": "Espagnol",
+      "people": [
+        {
+          "name": "Maria Gabriela Latil",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Lorna Poblet",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Isabelle Perret",
+          "coord": true,
+          "linkedin": ""
+        },
+        {
+          "name": "Hacina Rabhi",
+          "coord": false,
+          "linkedin": ""
+        }
+      ],
+      "position": 4
+    },
+    {
+      "name": "Histoire et Géographie",
+      "short_name": "Hist.-Géo",
+      "people": [
+        {
+          "name": "Alex Anger",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Sylvain Mitu-Blanc",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Mohamed Bouabdallaoui",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Pierre Burignat",
+          "coord": true,
+          "linkedin": ""
+        },
+        {
+          "name": "Pascal Cloix",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Olivier Gobet",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Wahib Jaafar",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Victorien Pelisson",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Kévin Taillandier",
+          "coord": false,
+          "linkedin": ""
+        }
+      ],
+      "position": 5
+    },
+    {
+      "name": "Lettres",
+      "short_name": "Lettres",
+      "people": [
+        {
+          "name": "Christophe Carrere",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Gwenola Cloatre",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Pascal Cloix",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Frédéric Collin",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Nazila Essalhi",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Samira Kamar Eddine",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Ramla Makke",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Mélanie Mitu",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Leila Mrini",
+          "coord": true,
+          "linkedin": ""
+        },
+        {
+          "name": "Aurore Pastre",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Julien Sazarin",
+          "coord": false,
+          "linkedin": ""
+        }
+      ],
+      "position": 6
+    },
+    {
+      "name": "Mathématiques",
+      "short_name": "Maths",
+      "people": [
+        {
+          "name": "Mourouj Dridi",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Nathalie Ecoffet",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Loïc Evanno",
+          "coord": true,
+          "linkedin": ""
+        },
+        {
+          "name": "Rachid Figua",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Nour Ghandour",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Gwenaelle Giraud Le Marec",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Mohamed Khayat",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Christine Koncewiez",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Pascal Roux",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Djamal Salhi",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Abir Zanzouri",
+          "coord": false,
+          "linkedin": ""
+        }
+      ],
+      "position": 7
+    },
+    {
+      "name": "Musique",
+      "short_name": "Musique",
+      "people": [
+        {
+          "name": "Sonia Mokrani",
+          "coord": true,
+          "linkedin": ""
+        }
+      ],
+      "position": 8
+    },
+    {
+      "name": "Philosophie",
+      "short_name": "Philo",
+      "people": [
+        {
+          "name": "Paul-Vincent Fontaine",
+          "coord": true,
+          "linkedin": ""
+        }
+      ],
+      "position": 9
+    },
+    {
+      "name": "Sciences économiques et sociales",
+      "short_name": "SES",
+      "people": [
+        {
+          "name": "Agnès Varboki",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Fatah Zaidi",
+          "coord": true,
+          "linkedin": ""
+        }
+      ],
+      "position": 10
+    },
+    {
+      "name": "Sciences physiques",
+      "short_name": "Sc. phys.",
+      "people": [
+        {
+          "name": "Mansour Bentaleb",
+          "coord": true,
+          "linkedin": ""
+        },
+        {
+          "name": "Abdelkrim Boudoukha",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Faycal Briki",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Innayda Maalouf",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Florian Redding",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Rachid Sarh Rouny",
+          "coord": false,
+          "linkedin": ""
+        }
+      ],
+      "position": 11
+    },
+    {
+      "name": "SVT",
+      "short_name": "SVT",
+      "people": [
+        {
+          "name": "Maud Averous-Durdan",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Mehdi El Harzi",
+          "coord": true,
+          "linkedin": ""
+        },
+        {
+          "name": "Cécile Soria Gondek",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Rodolphe Tannous",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Jad Tayeh",
+          "coord": false,
+          "linkedin": ""
+        }
+      ],
+      "position": 12
+    },
+    {
+      "name": "Technologie",
+      "short_name": "Techno",
+      "people": [
+        {
+          "name": "Sihem Ben Amor",
+          "coord": true,
+          "linkedin": ""
+        },
+        {
+          "name": "Imen Khoja",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Abir Zanzouri",
+          "coord": false,
+          "linkedin": ""
+        }
+      ],
+      "position": 13
+    },
+    {
+      "name": "NSI",
+      "short_name": "NSI",
+      "people": [
+        {
+          "name": "Sihem Ben Amor",
+          "coord": true,
+          "linkedin": ""
+        },
+        {
+          "name": "Imen Khoja",
+          "coord": false,
+          "linkedin": ""
+        },
+        {
+          "name": "Abir Zanzouri",
+          "coord": false,
+          "linkedin": ""
+        }
+      ],
+      "position": 14
+    },
+    {
+      "name": "PRIO",
+      "short_name": "PRIO",
+      "people": [
+        {
+          "name": "Caroline Birot",
+          "coord": false,
+          "linkedin": ""
+        }
+      ],
+      "position": 15
+    }
+  ],
+  "activities": [
+    {
+      "name": "Football",
+      "category": "Sport",
+      "icon": "foot",
+      "schedule": "Dimanche · 16h–17h · Groupe A & B MS-GS\nDimanche · 16h–17h15 · Groupe CP-CE1\nDimanche · 17h15–18h30 · CE2-CM1\nDimanche · 17h15–18h30 · CM2-6ème\nLundi · 16h–17h · Groupe C MS-GS\nLundi · 16h–17h15 · Groupe B CE1-CE2-CM1\nLundi · 17h30–19h · 5ème- 4ème-3ème\nMardi · 16h–17h · Groupe A & B MS-GS\nMardi · 16h–17h15 · CP-CE1\nMardi · 17h15–18h30 · CE2-CM1\nMardi · 17h15–18h30 · CM2-6ème\nMercredi · 16h–17h · Groupe C MS-GS\nMercredi · 16h–17h15 · Groupe B CE1-CE2-CM1\nMercredi · 17h30–19h · 5ème- 4ème-3ème\nJeudi · 17h–19h · Lycéens",
+      "coaches": "M. Mohamed KRIM ARBI, M. Wahib JAAFAR, M. Ayoub MEZIANE, M. Guillaume HANNUS, M. Enzo BELLOTEAU, M. Yassine DJOUZ",
+      "location": "Terrain de football",
+      "price": "1750 QAR / semestre",
+      "note": "Compétitions : ISF School World Cup (Suzhou, Chine) et MIUC (Muscat, Oman). Groupes Élite : voir la section dédiée.",
+      "position": 0
+    },
+    {
+      "name": "Football féminin",
+      "category": "Sport",
+      "icon": "foot",
+      "schedule": "Lundi · 16h15–17h30 · CE1-CE2-CM1-CM2\nLundi · 17h30–19h · Collégiennes & lycéennes\nMercredi · 17h30–19h · Collégiennes & lycéennes\nJeudi · 16h15–17h30 · CE1-CE2-CM1-CM2",
+      "coaches": "Mme Claudine RUIZ",
+      "location": "Terrain de football",
+      "price": "À confirmer auprès de l’Académie",
+      "note": "",
+      "position": 1
+    },
+    {
+      "name": "Basketball",
+      "category": "Sport",
+      "icon": "basket",
+      "schedule": "Dimanche · 17h–18h15 · CE2-CM1-CM2\nDimanche · 18h15–20h15 · Collégiens & Lycéens / Niveau avancé\nLundi · 16h–17h · CP-CE1\nMardi · 17h–18h15 · CE2-CM1-CM2\nMercredi · 17h–18h · CP-CE1\nJeudi · 17h–19h · Collégiens & Lycéens / Niveau débutant",
+      "coaches": "M. Slim RAJHI",
+      "location": "Petit gymnase",
+      "price": "1750 QAR / semestre",
+      "note": "Groupes Élite U16 et U18 : voir la section dédiée.",
+      "position": 2
+    },
+    {
+      "name": "Handball",
+      "category": "Sport",
+      "icon": "hand",
+      "schedule": "Dimanche · 17h–18h15 · CE2-CM1-CM2\nJeudi · 15h–16h15 · CE2-CM1-CM2",
+      "coaches": "Recrutement en cours",
+      "location": "Grand gymnase",
+      "price": "1750 QAR / semestre",
+      "note": "Coach en cours de recrutement.",
+      "position": 3
+    },
+    {
+      "name": "Volleyball",
+      "category": "Sport",
+      "icon": "volley",
+      "schedule": "Lundi · 17h–18h15 · CM1-CM2-6ème-5ème\nLundi · 18h15–19h30 · Groupe avancé 4ème-3ème- Lycéens/ Test de niveau obligatoire\nMardi · 17h–19h · Groupe Débutant & Intermédiaire 4ème-3ème- Lycéens\nMercredi · 18h15–19h30 · Groupe avancé 4ème-3ème- Lycéens/ Test de niveau obligatoire\nJeudi · 16h30–17h45 · CM1-CM2-6ème-5ème",
+      "coaches": "M. Khalil MOKRANE",
+      "location": "Petit gymnase, Grand gymnase",
+      "price": "1750 QAR / semestre",
+      "note": "Groupe avancé : test de niveau obligatoire.",
+      "position": 4
+    },
+    {
+      "name": "Badminton",
+      "category": "Sport",
+      "icon": "bad",
+      "schedule": "Lundi · 17h–19h · Niveau avancé CM2 – Terminale / Test de niveau obligatoire\nLundi · 19h–20h · Adultes\nMercredi · 17h–19h · Groupe Niveau Intermédiaire CM2-Terminale\nMercredi · 19h–20h · Adultes",
+      "coaches": "M. Yassine DJOUZ",
+      "location": "Grand gymnase",
+      "price": "1750 QAR / semestre. Cours adultes : 1300 QAR pour une séance par semaine, 1750 QAR pour deux séances.",
+      "note": "Niveau avancé : test de niveau obligatoire.",
+      "position": 5
+    },
+    {
+      "name": "Tennis de table",
+      "category": "Sport",
+      "icon": "pong",
+      "schedule": "Dimanche · 13h20–14h20 · Niveau Débutant CP-6ème\nJeudi · 13h20–14h20 · Niveau Débutant CP-6ème\nVendredi · 10h–11h · Niveau Intermédiaire & Avancé CE1-3ème\nSamedi · 10h–11h · Niveau Intermédiaire & Avancé CE1-3ème",
+      "coaches": "M. Hachmi ABID",
+      "location": "Grand gymnase, Petit gymnase",
+      "price": "1750 QAR / semestre",
+      "note": "",
+      "position": 6
+    },
+    {
+      "name": "Natation",
+      "category": "Sport",
+      "icon": "swim",
+      "schedule": "Lundi · 14h45–15h45 · CP-CE1-CE2 / Niveau Débutant\nLundi · 14h45–15h45 · CP-CE1-CE2 / Niveau Intermédiaire & Avancé\nMercredi · 14h45–15h45 · Groupe CP-CE1-CE2 / Niveau Débutant\nMercredi · 14h45–15h45 · Groupe CP-CE1-CE2 / Niveau Intermédiaire & Avancé\nVendredi · 12h30–13h30 · Groupe A & B MS-GS\nVendredi · 13h30–14h30 · Groupe B CP-CE1-CE2\nSamedi · 11h–12h · Groupe A & B MS-GS\nSamedi · 12h–13h · Groupe B CP-CE1-CE2",
+      "coaches": "M. Wajdi BENNACEUR, M. Anouar NACEUR",
+      "location": "Piscine",
+      "price": "1750 QAR / semestre",
+      "note": "",
+      "position": 7
+    },
+    {
+      "name": "Athlétisme",
+      "category": "Sport",
+      "icon": "run",
+      "schedule": "Dimanche · 16h30–17h30 · 6ème-5ème\nDimanche · 17h30–18h30 · 4ème-3ème-Lycéens\nLundi · 16h30–17h30 · CP-CE1\nMardi · 17h–18h · CM1-CM2\nMercredi · 16h30–17h30 · 6ème-5ème\nMercredi · 17h30–18h30 · 4ème-3ème- Lycéens\nJeudi · 16h30–17h30 · CP-CE1\nJeudi · 17h30–18h30 · CM1-CM2",
+      "coaches": "Mme Fatma BEN LAHMEDI, M. Alaeddine BOUALI",
+      "location": "Piste d’athlétisme",
+      "price": "1750 QAR / semestre",
+      "note": "",
+      "position": 8
+    },
+    {
+      "name": "Judo",
+      "category": "Sport",
+      "icon": "judo",
+      "schedule": "Dimanche · 13h20–14h20 · MS-GS\nDimanche · 14h30–15h30 · Groupe CP-CE1-CE2\nMardi · 13h20–14h20 · MS-GS\nMardi · 14h30–15h30 · Groupe CM1-CM2-6e\nJeudi · 13h20–14h20 · Groupe CP-CE1-CE2\nJeudi · 14h30–15h30 · Groupe CM1-CM2-6e",
+      "coaches": "M. Sami MEKNI",
+      "location": "Salle de judo",
+      "price": "1750 QAR / semestre",
+      "note": "",
+      "position": 9
+    },
+    {
+      "name": "Jiu-Jitsu",
+      "category": "Sport",
+      "icon": "judo",
+      "schedule": "Lundi · 13h20–14h20 · CP-CE1\nLundi · 14h30–15h30 · CE2-CM1-CM2-6ème\nMercredi · 13h20–14h20 · CP-CE1\nMercredi · 14h30–15h30 · CE2-CM1-CM2-6ème",
+      "coaches": "M. Abdel Aziz CHERIGUI",
+      "location": "Salle de judo",
+      "price": "1750 QAR / semestre",
+      "note": "",
+      "position": 10
+    },
+    {
+      "name": "Karaté",
+      "category": "Sport",
+      "icon": "judo",
+      "schedule": "Dimanche · 16h–17h · CE1-CE2-CM1-CM2\nJeudi · 17h–18h · CE1-CE2-CM1-CM2",
+      "coaches": "M. Haitham JLIDI",
+      "location": "Salle de motricité",
+      "price": "1750 QAR / semestre",
+      "note": "",
+      "position": 11
+    },
+    {
+      "name": "Capoeira",
+      "category": "Sport",
+      "icon": "dance",
+      "schedule": "Lundi · 17h–18h · CP-CE1\nMardi · 17h–18h · CE2-CM1-CM2",
+      "coaches": "M. Erce SENOCAK (Coach Pinto)",
+      "location": "Salle de motricité",
+      "price": "1300 QAR / semestre",
+      "note": "",
+      "position": 12
+    },
+    {
+      "name": "Gymnastique",
+      "category": "Sport",
+      "icon": "gym",
+      "schedule": "Dimanche · 13h20–14h20 · Groupe A CE2-CM1-CM2- 6ème\nDimanche · 17h–18h · Groupe B CE2-CM1-CM2-6ème-5ème\nLundi · 13h20–14h20 · Groupe A MS-GS\nLundi · 16h–17h · Groupe B MS-GS\nMardi · 13h20–14h20 · Groupe A CP-CE1\nMardi · 16h–17h · Groupe B CP-CE1\nMercredi · 13h20–14h20 · Groupe A MS-GS\nMercredi · 14h20–15h20 · Groupe A CE2-CM1-CM2-6ème\nMercredi · 16h–17h · Groupe B MS-GS\nMercredi · 17h–18h · Groupe B CE2-CM1-CM2-6ème-5ème\nJeudi · 13h20–14h20 · Groupe A CP-CE1\nJeudi · 16h–17h · Groupe B CP-CE1",
+      "coaches": "Mme Amani DHAOUADI, Mme Nesrine AMMARI, Mme Yasmine KH.",
+      "location": "Salle de motricité",
+      "price": "1750 QAR / semestre",
+      "note": "",
+      "position": 13
+    },
+    {
+      "name": "Gymnastique Rythmique",
+      "category": "Sport",
+      "icon": "ribbon",
+      "schedule": "Samedi · 10h–12h · CE1-CE2-CM1-CM2-6ème- 5ème",
+      "coaches": "Mme Hiba FERCHICHI",
+      "location": "Grand gymnase",
+      "price": "1750 QAR / semestre",
+      "note": "",
+      "position": 14
+    },
+    {
+      "name": "Pilates",
+      "category": "Sport",
+      "icon": "yoga",
+      "schedule": "Dimanche · 17h–18h · Adultes\nMardi · 17h–18h · Adultes",
+      "coaches": "Mme Alya KAZIMOVA",
+      "location": "Salle de danse",
+      "price": "Cours adultes : 1300 QAR pour une séance par semaine, 1750 QAR pour deux séances.",
+      "note": "Cours réservé aux adultes.",
+      "position": 15
+    },
+    {
+      "name": "Dessin & Peinture",
+      "category": "Arts",
+      "icon": "art",
+      "schedule": "Dimanche · 13h20–14h20 · Groupe A CE1-CE2-CM1-CM2\nDimanche · 14h30–15h30 · Groupe B CE2-CM1-CM2\nDimanche · 16h–17h · Groupe C Collégiens & Lycéens\nLundi · 13h20–14h20 · Groupe D CP-CE1\nLundi · 14h30–15h30 · Groupe E CM2-6ème-5ème",
+      "coaches": "Mme Solange AHDAB",
+      "location": "Salle d'arts plastiques",
+      "price": "1750 QAR / semestre. Cours adultes : 1300 QAR pour une séance par semaine, 1750 QAR pour deux séances.",
+      "note": "",
+      "position": 16
+    },
+    {
+      "name": "Street Jazz",
+      "category": "Arts",
+      "icon": "dance",
+      "schedule": "Lundi · 13h20–14h20 · CP - CE1\nLundi · 16h–17h · Adultes\nLundi · 17h–18h · Collégiens & Lycéens\nMercredi · 13h20–14h20 · CE2-CM1-CM2",
+      "coaches": "Mme Carla EL-LADKI",
+      "location": "Salle de danse",
+      "price": "1300 QAR / semestre. Adultes : 1300 QAR pour une séance par semaine.",
+      "note": "",
+      "position": 17
+    },
+    {
+      "name": "Théâtre",
+      "category": "Arts",
+      "icon": "theatre",
+      "schedule": "Dimanche · 15h15–16h30 · Groupe CE2-CM1 · en anglais\nDimanche · 17h–18h30 · Groupe 4ème-3ème-2nde-1ère\nLundi · 15h15–16h30 · 6ème-5ème · théâtre et art en anglais\nMardi · 15h15–16h30 · Groupe CM2 · théâtre et art en anglais\nJeudi · 15h45–17h · CE1-CE2-CM1\nJeudi · 17h10–18h40 · CM2-6ème-5ème",
+      "coaches": "Mme Linda GARCIN, Mme Roua KALAI, M. Anthony BOYLE, M. Walid MBAREK",
+      "location": "Amphithéâtre / Salle de classe, Amphithéâtre",
+      "price": "1750 QAR / semestre",
+      "note": "Ateliers en français et en anglais.",
+      "position": 18
+    },
+    {
+      "name": "Couture",
+      "category": "Arts",
+      "icon": "scissors",
+      "schedule": "Mardi · 15h–16h15 · CM1-CM2-Collégiens",
+      "coaches": "Mme Amandine CRIMIER",
+      "location": "Salle de permanence",
+      "price": "1750 QAR / semestre",
+      "note": "",
+      "position": 19
+    },
+    {
+      "name": "Petit Chef",
+      "category": "Arts",
+      "icon": "chef",
+      "schedule": "Dimanche · 13h30–14h30 · Groupe A MS-GS\nDimanche · 14h45–16h · Groupe C CP-CE1-CE2-CM1-CM2 / Niveau avancé\nLundi · 14h45–16h · Groupe A CP-CE1-CE2-CM1-CM2\nLundi · 16h10–17h25 · Groupe B CP-CE1-CE2-CM1-CM2\nMardi · 13h30–14h30 · MS-GS _ Groupe B\nMercredi · 13h30–14h30 · Groupe C MS-GS",
+      "coaches": "Mme Radia FILALI, Mme Majda BOUKARI",
+      "location": "Cuisine pédagogique",
+      "price": "1300 QAR / semestre",
+      "note": "",
+      "position": 20
+    },
+    {
+      "name": "Master Chef",
+      "category": "Arts",
+      "icon": "chef",
+      "schedule": "Dimanche · 16h10–17h40 · Pâtisserie française - Groupe Collégiens & Lycéens",
+      "coaches": "Mme Majda BOUKARI",
+      "location": "Cuisine pédagogique",
+      "price": "1750 QAR / semestre",
+      "note": "Pâtisserie française, pour collégiens et lycéens.",
+      "position": 21
+    },
+    {
+      "name": "Robotique & Informatique",
+      "category": "Technologie",
+      "icon": "robot",
+      "schedule": "Lundi · 16h–17h30 · Groupe Collégiens\nMardi · 15h–16h30 · CE2-CM1-CM2\nJeudi · 13h30–15h · CP-CE1",
+      "coaches": "Mme Abir ZANZOURI",
+      "location": "FabLab",
+      "price": "1750 QAR / semestre",
+      "note": "",
+      "position": 22
+    },
+    {
+      "name": "Programmation",
+      "category": "Technologie",
+      "icon": "code",
+      "schedule": "Mercredi · 13h30–14h30 · Niveaux Débutant & Intermédiaire & Avancé",
+      "coaches": "Mme Nour GHANDOUR",
+      "location": "Salle d'informatique",
+      "price": "1300 QAR / semestre",
+      "note": "",
+      "position": 23
+    },
+    {
+      "name": "Jeux d’échecs",
+      "category": "Culture",
+      "icon": "chess",
+      "schedule": "Dimanche · 13h30–14h30 · Groupe A Débutant\nDimanche · 14h30–15h30 · Niveau Intermédiaire & Avancé\nMardi · 13h30–14h30 · Groupe B Niveau Débutant\nMercredi · 13h30–14h30 · Groupe A Débutant\nMercredi · 14h30–15h30 · Groupe - Niveau Intermédiaire & Avancé\nJeudi · 13h30–14h30 · Groupe B Niveau Débutant",
+      "coaches": "M. Franck ROCHEL, Mme HAMDOUCHI",
+      "location": "Salle de classe",
+      "price": "1750 QAR / semestre",
+      "note": "",
+      "position": 24
+    },
+    {
+      "name": "Cercle de lecture",
+      "category": "Culture",
+      "icon": "book",
+      "schedule": "Mercredi · 13h30–14h30 · CE2-CM1",
+      "coaches": "M. Fabrice MABILLE",
+      "location": "Salle de classe",
+      "price": "1300 QAR / semestre",
+      "note": "",
+      "position": 25
+    },
+    {
+      "name": "Les histoires prennent vie",
+      "category": "Culture",
+      "icon": "bubble",
+      "schedule": "Lundi · 13h45–14h45 · CP-CE1",
+      "coaches": "Mme Nazila ESSALHI",
+      "location": "BCD / Amphithéâtre",
+      "price": "1750 QAR / semestre",
+      "note": "",
+      "position": 26
+    },
+    {
+      "name": "Devoirs encadrés & Coup de pouce",
+      "category": "Culture",
+      "icon": "pencil",
+      "schedule": "Dimanche · 13h30–14h30 · Niveau CE1\nDimanche · 13h30–14h30 · Niveau CE2\nLundi · 13h30–14h30 · Niveau CP\nLundi · 13h30–14h30 · Niveau CM1\nMardi · 13h30–14h30 · Niveau CE2\nMardi · 13h30–14h30 · Niveau CM2\nJeudi · 13h30–14h30 · Niveau CP\nJeudi · 13h30–14h30 · Niveau CE1\nJeudi · 13h30–14h30 · Niveau CM1\nJeudi · 13h30–14h30 · Niveau CM2",
+      "coaches": "Mme Christel DANTON, M. Khalil MOKRANE, Mme Yvelise DELAHAYE, Mme Catherine MYTHS, M. Fabrice MABILLE, Mme Nadia LARGOU, Mme Julie LAPINE, Mme Elodie DIOP, Mme Christelle ASSELIN, Mme Stéphanie ROUCHY",
+      "location": "Salle de classe",
+      "price": "1300 QAR pour une séance par semaine · 1750 QAR pour deux séances par semaine",
+      "note": "",
+      "position": 27
+    },
+    {
+      "name": "Piano & Solfège",
+      "category": "Musique",
+      "icon": "piano",
+      "schedule": "Lundi · 13h20–14h20 · Niveau Débutant\nLundi · 14h30–15h30 · Niveau Intermédiaire\nLundi · 15h40–16h40 · Niveau Avancé\nJeudi · 13h20–14h20 · Niveau Débutant\nJeudi · 14h30–15h30 · Niveau Intermédiaire\nJeudi · 15h40–16h40 · Niveau Avancé",
+      "coaches": "M. Samuel Raoul BATOUM",
+      "location": "Salle de musique",
+      "price": "1750 QAR / semestre",
+      "note": "",
+      "position": 28
+    },
+    {
+      "name": "Guitare & Solfège",
+      "category": "Musique",
+      "icon": "guitar",
+      "schedule": "Dimanche · 13h20–14h20 · Niveau Intermédiaire\nDimanche · 14h30–15h30 · Niveau Débutant\nMercredi · 15h–16h · Niveau Intermédiaire\nMercredi · 16h10–17h10 · Niveau Débutant",
+      "coaches": "Mme Sonia MOKRANI",
+      "location": "Salle de musique",
+      "price": "1750 QAR / semestre",
+      "note": "",
+      "position": 29
+    }
+  ]
+}

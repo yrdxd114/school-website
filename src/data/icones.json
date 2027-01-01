@@ -1,0 +1,102 @@
+{
+  "foot": {
+    "libelle": "Ballon de football",
+    "dessin": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 8l3 2.2-1.2 3.5h-3.6L9 10.2z\"/><path d=\"M12 3v5M20.5 9.5L15 10.2M17.5 19.5l-3.7-5.8M6.5 19.5l3.7-5.8M3.5 9.5L9 10.2\"/>"
+  },
+  "basket": {
+    "libelle": "Basketball",
+    "dessin": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 3v18M3 12h18M5.6 5.6c3 3 3 10.8 0 12.8M18.4 5.6c-3 3-3 10.8 0 12.8\"/>"
+  },
+  "hand": {
+    "libelle": "Handball",
+    "dessin": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3.5 9c4 1.5 13 1.5 17 0M3.5 15c4-1.5 13-1.5 17 0M12 3v18\"/>"
+  },
+  "volley": {
+    "libelle": "Volleyball",
+    "dessin": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 3c2 3 2 6 0 9M12 12c3 0 6-1 8.4-3M12 12c-2 3-5 4.5-8.4 3.3\"/>"
+  },
+  "bad": {
+    "libelle": "Badminton",
+    "dessin": "<path d=\"M12 21a2.5 2.5 0 0 1-2.5-2.5h5A2.5 2.5 0 0 1 12 21z\"/><path d=\"M9.5 18.5L7 5M14.5 18.5L17 5M12 18.5V4M7 5h10\"/>"
+  },
+  "pong": {
+    "libelle": "Tennis de table",
+    "dessin": "<circle cx=\"10\" cy=\"10\" r=\"6\"/><path d=\"M14.5 14.5l6 6\"/><circle cx=\"19\" cy=\"5.5\" r=\"1.6\"/>"
+  },
+  "swim": {
+    "libelle": "Natation",
+    "dessin": "<circle cx=\"17\" cy=\"6\" r=\"2\"/><path d=\"M3 18c2 1.5 4 1.5 6 0s4-1.5 6 0 4 1.5 6 0M5 13l5-3 4 3 2-3\"/>"
+  },
+  "run": {
+    "libelle": "Athlétisme",
+    "dessin": "<circle cx=\"15\" cy=\"4.5\" r=\"2\"/><path d=\"M12 8l-3 3 3 2-2 5M12 8l4 2 3-1M12 13l4 2 1 5M9 11l-4 1\"/>"
+  },
+  "judo": {
+    "libelle": "Arts martiaux",
+    "dessin": "<path d=\"M3 9h18v5H3z\"/><path d=\"M12 14l-3 7M12 14l3 7M9 9v5M15 9v5\"/>"
+  },
+  "dance": {
+    "libelle": "Danse",
+    "dessin": "<circle cx=\"12\" cy=\"4.5\" r=\"2\"/><path d=\"M12 7v5l-4 3M12 12l4 2.5 1 5M8 15l-2 5M9 9l-4 1M15 9l4-2\"/>"
+  },
+  "gym": {
+    "libelle": "Gymnastique",
+    "dessin": "<circle cx=\"12\" cy=\"5\" r=\"2\"/><path d=\"M12 7v6M5 10l7-1 7 1M12 13l-4 8M12 13l4 8\"/>"
+  },
+  "ribbon": {
+    "libelle": "Gym rythmique",
+    "dessin": "<circle cx=\"8\" cy=\"5\" r=\"2\"/><path d=\"M8 7v6l-3 7M8 13l3 7M5 10h6M11 10c4-3 6-1 9-4M16 8c-1 3 1 5-2 7\"/>"
+  },
+  "yoga": {
+    "libelle": "Pilates",
+    "dessin": "<circle cx=\"12\" cy=\"5\" r=\"2\"/><path d=\"M12 8v5M7 21c0-4 5-4 5-8M17 21c0-4-5-4-5-8M4 21h16\"/>"
+  },
+  "art": {
+    "libelle": "Peinture",
+    "dessin": "<path d=\"M12 3a9 9 0 1 0 0 18c1.5 0 2-1 1.5-2.2-.5-1.2.3-2.3 1.7-2.3H17a4 4 0 0 0 4-4c0-4.8-4-9.5-9-9.5z\"/><circle cx=\"7.5\" cy=\"11\" r=\"1\"/><circle cx=\"10\" cy=\"7\" r=\"1\"/><circle cx=\"15\" cy=\"7\" r=\"1\"/>"
+  },
+  "theatre": {
+    "libelle": "Théâtre",
+    "dessin": "<path d=\"M4 5h9v6a4.5 4.5 0 0 1-9 0z\"/><path d=\"M8 13.5c1 .8 2 .8 3 0M6.5 8h1M10 8h1\"/><path d=\"M11 9h9v6a4.5 4.5 0 0 1-9 0z\"/>"
+  },
+  "scissors": {
+    "libelle": "Couture",
+    "dessin": "<circle cx=\"6\" cy=\"6\" r=\"2.5\"/><circle cx=\"6\" cy=\"18\" r=\"2.5\"/><path d=\"M8 8l12 10M8 16L20 6\"/>"
+  },
+  "chef": {
+    "libelle": "Cuisine",
+    "dessin": "<path d=\"M7 14v5h10v-5\"/><path d=\"M7 14a4 4 0 1 1 1.5-7.7 3.5 3.5 0 0 1 7 0A4 4 0 1 1 17 14z\"/><path d=\"M7 17h10\"/>"
+  },
+  "robot": {
+    "libelle": "Robotique",
+    "dessin": "<rect x=\"5\" y=\"8\" width=\"14\" height=\"10\" rx=\"2\"/><path d=\"M12 8V4M9 13h.01M15 13h.01M9 21v-3M15 21v-3\"/>"
+  },
+  "code": {
+    "libelle": "Programmation",
+    "dessin": "<path d=\"M8 8l-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14\"/>"
+  },
+  "chess": {
+    "libelle": "Échecs",
+    "dessin": "<circle cx=\"12\" cy=\"6\" r=\"2.6\"/><path d=\"M10 9.5h4M12 9.5c0 3-3 4-3 8h6c0-4-3-5-3-8zM7 21h10M8 17.5h8\"/>"
+  },
+  "book": {
+    "libelle": "Lecture",
+    "dessin": "<path d=\"M4 5h6a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H4zM20 5h-6a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h6z\"/>"
+  },
+  "bubble": {
+    "libelle": "Histoires",
+    "dessin": "<path d=\"M4 5h16v11H9l-5 4z\"/><path d=\"M8 9h8M8 12h5\"/>"
+  },
+  "pencil": {
+    "libelle": "Devoirs",
+    "dessin": "<path d=\"M4 20l1-4L16 5l3 3L8 19z\"/><path d=\"M14 7l3 3\"/>"
+  },
+  "piano": {
+    "libelle": "Piano",
+    "dessin": "<rect x=\"3\" y=\"6\" width=\"18\" height=\"12\" rx=\"2\"/><path d=\"M8 6v12M12 6v12M16 6v12\"/>"
+  },
+  "guitar": {
+    "libelle": "Guitare",
+    "dessin": "<circle cx=\"9\" cy=\"15\" r=\"5\"/><path d=\"M12.5 11.5L20 4M18 3l3 3\"/><circle cx=\"9\" cy=\"15\" r=\"1.2\"/>"
+  }
+}

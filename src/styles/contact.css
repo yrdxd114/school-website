@@ -1,0 +1,13 @@
+.contact { display: flex; flex-wrap: wrap; gap: 56px; padding: 80px var(--gutter); }
+.contact__info { flex: 1 1 min(100%, 340px); min-width: 0; display: flex; flex-direction: column; gap: 18px; }
+.contact__info h1 { font-size: clamp(38px, 7vw, 52px); line-height: 1.08; color: var(--navy); }
+.contact__info address { font-size: 16px; font-style: normal; line-height: 1.9; color: var(--ink-mid); }
+.contact__info a { font-weight: 600; color: var(--red); }
+.contact__form { flex: 1 1 min(100%, 440px); min-width: 0; display: flex; flex-direction: column; gap: 16px; padding: 32px; }
+.contact__form label { font-size: 14px; font-weight: 600; color: var(--navy); }
+.contact__form .btn { padding: 15px 28px; }
+.contact__thanks { font-family: var(--serif); font-size: 26px; line-height: 1.4; color: var(--navy); }
+@media (max-width: 640px) {
+  .contact { padding-block: 48px; gap: 32px; }
+  .contact__form { box-sizing: border-box; padding: 24px 20px; }
+}

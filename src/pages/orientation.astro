@@ -1,0 +1,119 @@
+---
+import Base from '../layouts/Base.astro';
+import destinations from '../data/destinations.json';
+import '../styles/orientation.css';
+
+const chiffres = [
+  ['99 %', 'de réussite au baccalauréat'],
+  ['99,5 %', 'de réussite au brevet'],
+  ['8', 'pays de destination'],
+];
+const examens = [
+  {
+    nom: 'Baccalauréat',
+    session: 'SESSION 2025 · 1ER GROUPE',
+    note: 'En 2022, le taux de réussite au baccalauréat était de 97,5 %.',
+    taux: [['99', 'de réussite'], ['90', 'de mentions'], ['29', 'de mentions Très bien']],
+  },
+  {
+    nom: 'Diplôme national du brevet',
+    session: 'SESSION 2025',
+    note: 'En 2022, le taux de réussite au brevet était de 98,9 %.',
+    taux: [['99,5', 'de réussite'], ['97,4', 'de mentions'], ['72,8', 'de mentions Très bien']],
+  },
+];
+const couleurs = ['#B5271F', '#14264B', '#D95B52'];
+const perimetre = 2 * Math.PI * 54;
+const reste = (taux) => (perimetre * (1 - parseFloat(taux.replace(',', '.')) / 100)).toFixed(2);
+
+const etapes = [
+  ['Explorer', 'Découverte des filières et des métiers, choix des spécialités en fin de seconde.'],
+  ['Construire son projet', 'Entretiens individuels, guide d’orientation et rencontres avec des établissements du supérieur.'],
+  ['Candidater', 'Parcoursup pour la France, UCAS pour le Royaume-Uni, dossiers internationaux pour les autres pays.'],
+];
+---
+
+<Base titre="Orientation" description="Résultats aux examens, destinations des bacheliers et accompagnement à l’orientation au Lycée Bonaparte de Doha.">
+  <section class="orient-hero">
+    <a class="btn btn--ghost" href="/">← Accueil</a>
+    <span class="script script--rose" style="--fs:36px">Après le lycée</span>
+    <h1 class="hero-title">Découvrir l’orientation</h1>
+    <p>Des résultats parmi les meilleurs du réseau, et des bacheliers qui poursuivent leurs études aux quatre coins du monde. Voici où mène le lycée Bonaparte.</p>
+    <div class="row figures" style="--gap:14px">
+      {chiffres.map(([valeur, libelle]) => <div><b>{valeur}</b><span>{libelle}</span></div>)}
+    </div>
+  </section>
+
+  <section class="section on-ivory stack" style="--gap:30px">
+    <div class="titled-line">
+      <h2 class="title" style="--fs:46px">Nos résultats aux examens</h2><span class="script" style="--fs:30px">l’excellence pour chacun</span>
+    </div>
+    <div class="row" style="--gap:24px">
+      {examens.map(({ nom, session, note, taux }) => (
+        <div class="exam">
+          <div class="exam__head"><b>{nom}</b><span>{session}</span></div>
+          <div class="exam__rings">
+            {taux.map(([valeur, libelle], i) => (
+              <div class="ring">
+                <div class="ring__chart">
+                  <svg viewBox="0 0 132 132" width="132" height="132" aria-hidden="true">
+                    <circle cx="66" cy="66" r="54" stroke="#E4E1D8"></circle>
+                    <circle class="ring__value" cx="66" cy="66" r="54" stroke={couleurs[i]} style={`--c:${perimetre.toFixed(2)};--o:${reste(valeur)}`}></circle>
+                  </svg>
+                  <span>{valeur} %</span>
+                </div>
+                <span class="ring__label">{libelle}</span>
+              </div>
+            ))}
+          </div>
+          <p>{note}</p>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section class="world">
+    <div class="world__head">
+      <span class="script script--rose" style="--fs:32px">Et après ?</span>
+      <h2 class="title" style="--fs:46px">Où vont nos bacheliers</h2>
+      <p>Faites défiler : le globe pivote vers chaque destination. Vous pouvez aussi choisir un pays ou lancer le voyage.</p>
+      <div class="row world__chips" style="--gap:8px">
+        <button class="btn" id="voyage" type="button">▶ Lancer le voyage</button>
+        {destinations.map(({ pays }, i) => <button class="pill world__chip" type="button" aria-pressed={String(i === 0)}>{pays}</button>)}
+      </div>
+    </div>
+    <div class="world__track">
+      <div class="globe">
+        <div class="globe__ball">
+          <div class="globe__sphere"></div>
+          <svg id="globe" viewBox="0 0 600 600" aria-hidden="true"></svg>
+          <div class="globe__shade"></div>
+        </div>
+      </div>
+      <div class="world__steps">
+        {destinations.map(({ surtitre, titre, ville, texte }, i) => (
+          <div class="world__step">
+            <div class:list={['world__card', { 'is-active': i === 0 }]}>
+              <span class="world__eyebrow">{surtitre.toUpperCase()}</span>
+              <h3>{titre}</h3>
+              <span class="world__city">{i === 0 ? 'Lycée Bonaparte · Qatar' : ville}</span>
+              <p>{texte}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section on-sand stack" style="--bottom:80px;--gap:26px">
+    <h2 class="title" style="--fs:42px">Un accompagnement de la seconde à la terminale</h2>
+    <div class="grid">
+      {etapes.map(([titre, texte], i) => <div class="support"><span>0{i + 1}</span><b>{titre}</b><p>{texte}</p></div>)}
+      <div class="support support--contact"><b>Une question sur l’orientation ?</b><a class="btn" href="/contact/">Nous contacter</a></div>
+    </div>
+  </section>
+</Base>
+
+<script>
+  import '../scripts/orientation.js';
+</script>

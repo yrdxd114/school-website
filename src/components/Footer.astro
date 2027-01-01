@@ -1,0 +1,29 @@
+---
+import { liens, site } from '../config/site.js';
+---
+
+<footer class="footer">
+  <div class="footer__cols">
+    <div class="footer__brand">
+      <div class="footer__logos">
+        <img src="/images/logo-lycee-bonaparte.png" alt="Lycée Bonaparte" width="437" height="90" />
+        <img src="/images/logo-aefe.png" alt="AEFE" width="762" height="381" />
+      </div>
+      <span>Lycée français de Doha<br />Al Intisar Street · BP 6110<br />Doha, Qatar · {site.telephone}</span>
+    </div>
+    <div class="footer__links">
+      <b>Liens utiles</b>
+      <a href={liens.pronote}>Pronote</a>
+      <a href="https://lycee-bonaparte.fr/en/calendrier-scolaire-2024-2025/">Calendrier scolaire</a>
+      <a href="https://lycee-bonaparte.fr/en/canteen/">Restauration</a>
+      <a href="https://lycee-bonaparte.fr/en/life-in-qatar/">La vie au Qatar</a>
+    </div>
+    <div class="footer__links">
+      <b>Partenaires institutionnels</b>
+      <a href="https://www.aefe.fr/">AEFE</a>
+      <a href="https://www.education.gouv.fr/">Ministère de l’Éducation nationale</a>
+      <a href="https://qa.ambafrance.org/">Ambassade de France à Doha</a>
+    </div>
+  </div>
+  <span class="footer__legal">© Lycée Bonaparte.{!site.officiel && ' Maquette conceptuelle.'}</span>
+</footer>

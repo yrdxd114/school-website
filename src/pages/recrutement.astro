@@ -1,0 +1,43 @@
+---
+import Base from '../layouts/Base.astro';
+import SectionHead from '../components/SectionHead.astro';
+import '../styles/recrutement.css';
+---
+
+<Base titre="Recrutement" description="Les postes ouverts au Lycée Bonaparte de Doha et les conditions pour postuler.">
+  <section class="banner">
+    <div class="banner__photo"><img src="/images/facade.webp" alt="Façade du Lycée Bonaparte" /></div>
+    <span class="script script--rose">Rejoignez-nous</span>
+    <h1>Nous recrutons</h1>
+    <p>Le Lycée Bonaparte cherche des personnels qualifiés et motivés, prêts à rejoindre une communauté éducative engagée au service de la réussite de chacun.</p>
+  </section>
+
+  <section class="section on-ivory stack" style="--top:64px;--bottom:32px;--gap:24px">
+    <SectionHead surtitre="POSTES OUVERTS" titre="Les postes à pourvoir" taille={40} ecart={10} />
+    <div class="jobs">
+      <div class="jobs__head" aria-hidden="true">
+        <span>POSTE</span><span>POSTES</span><span>CONTRAT</span><span>DATE LIMITE</span><span>FICHE DE POSTE</span><span>CANDIDATER</span>
+      </div>
+      <div class="jobs__list" id="liste-postes" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section class="apply on-ivory">
+    <div class="apply__card apply__card--sand">
+      <span class="script" style="--fs:30px">Avant de postuler</span>
+      <h3>Conditions pour postuler</h3>
+      <p>Retrouvez dans ce document les conditions et les pièces à fournir pour déposer votre candidature.</p>
+      <a class="btn btn--navy" href="/documents/conditions-candidature.pdf" target="_blank" rel="noopener">Consulter le PDF ↗</a>
+    </div>
+    <div class="apply__card apply__card--navy">
+      <h3>Des questions ?</h3>
+      <a class="btn btn--white" href="/contact/">Contactez-nous →</a>
+    </div>
+  </section>
+
+  <section class="admin-link on-ivory"><a href="/admin/">Espace administrateur</a></section>
+</Base>
+
+<script>
+  import '../scripts/recrutement.js';
+</script>

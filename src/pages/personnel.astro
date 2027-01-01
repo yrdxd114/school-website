@@ -1,0 +1,124 @@
+---
+import Base from '../layouts/Base.astro';
+import SectionHead from '../components/SectionHead.astro';
+import contenu from '../data/personnel.json';
+import '../styles/personnel.css';
+
+const { direction, administration, vieScolaire } = contenu;
+const visibles = 10;
+const initiales = (nom) => nom.split(' ').filter((mot) => /^[A-Za-zÀ-ÿ]/.test(mot)).slice(0, 2).map((mot) => mot[0]).join('').toUpperCase();
+---
+
+<Base titre="Personnel" description="Direction, équipe administrative, enseignants et vie scolaire du Lycée Bonaparte de Doha.">
+  <section class="team-hero">
+    <div class="team-hero__photo"><img src="/images/personnel.jpg" alt="Le personnel du lycée réuni dans l’auditorium" /></div>
+    <span class="script script--rose">Notre équipe</span>
+    <h1>Une communauté éducative engagée</h1>
+    <p>« Une communauté éducative tournée vers un objectif commun : la réussite et l’épanouissement de chacun. »</p>
+    <div class="row" style="--gap:12px;margin-top:8px">
+      <span class="team-hero__count">Plus de 190 personnels chaque jour</span>
+      <a class="team-hero__link" href="#organigramme">Voir l’organigramme</a>
+    </div>
+  </section>
+
+  <section class="section on-ivory stack" style="--top:80px;--bottom:40px;--gap:28px">
+    <SectionHead surtitre="DIRECTION" titre="La direction pédagogique et administrative" />
+    <div class="grid" style="--col:200px;--gap:18px">
+      {direction.map(({ nom, fonction, photo }) => (
+        <div class="card leader"><img src={photo} alt={nom} loading="lazy" /><b>{nom}</b><span>{fonction}</span></div>
+      ))}
+    </div>
+  </section>
+
+  <section class="section on-ivory stack" style="--top:56px;--gap:28px">
+    <SectionHead
+      surtitre="ÉQUIPE ADMINISTRATIVE"
+      titre="Au service de la communauté"
+      largeur={820}
+      texte="Mobilisée pour offrir les meilleures conditions d’apprentissage dans un climat de confiance et de respect, l’équipe assure la gestion quotidienne de l’établissement : comptabilité, ressources humaines, communication, informatique, médico-scolaire, intendance, transport scolaire et activités périscolaires."
+    />
+    <div class="grid" id="administration" style="--col:280px">
+      {administration.map(({ nom, fonction }, i) => (
+        <div class="card member" hidden={i >= visibles}>
+          <span class="avatar" aria-hidden="true">{initiales(nom)}</span>
+          <div><b>{nom}</b><span>{fonction}</span></div>
+        </div>
+      ))}
+    </div>
+    <button class="btn btn--navy team-more" id="voir-plus" type="button" data-visible={visibles} aria-expanded="false">Voir plus ({administration.length - visibles} personnes)</button>
+  </section>
+
+  <section class="teachers on-sand">
+    <div class="teachers__head">
+      <SectionHead
+        surtitre="ÉQUIPE PÉDAGOGIQUE"
+        titre="Des enseignants unis par discipline"
+        largeur={900}
+        texte="Le travail en équipe est développé dans chaque discipline et chaque niveau, avec des échanges de pratiques, des formations internes et des projets qui réunissent plusieurs disciplines autour du professeur principal. Tournez le cadran pour découvrir les professeurs de chaque discipline, au collège et au lycée."
+      />
+    </div>
+    <div class="teachers__body">
+      <div class="dial">
+        <div class="dial__wheel">
+          <div class="dial__disc"></div>
+          <div class="dial__ring" id="roue"></div>
+          <div class="dial__hub"><span class="script script--rose" style="--fs:26px">Discipline</span><b id="roue-nom"></b></div>
+          <div class="dial__pointer"></div>
+        </div>
+      </div>
+      <div class="teachers__panel">
+        <div class="teachers__card">
+          <h3><span id="discipline-nom"></span> <small id="discipline-nombre"></small></h3>
+          <div class="row" id="professeurs"></div>
+          <div id="professeur"></div>
+          <span class="teachers__note">Les coordonnateurs de discipline sont signalés par un fond bleu.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="school-life on-ivory">
+    <div class="school-life__text">
+      <span class="eyebrow">LA VIE SCOLAIRE</span>
+      <h2 class="title" style="--fs:40px">Veiller, suivre, animer</h2>
+      <p class="lead" style="font-size:16px">Deux conseillers principaux d’éducation organisent le service et coordonnent huit assistants d’éducation. Leurs responsabilités se répartissent en trois domaines.</p>
+      <div class="stack" style="--gap:10px">
+        <div class="duty"><b>Le fonctionnement de l’établissement :</b> suivi des absences avec les familles, surveillance et sécurité des élèves.</div>
+        <div class="duty"><b>Le suivi de la scolarité :</b> lien entre l’équipe enseignante, la direction, les élèves, les familles et le service de santé.</div>
+        <div class="duty"><b>L’animation éducative :</b> participation à la politique éducative et au volet éducatif du projet d’établissement.</div>
+      </div>
+    </div>
+    <div class="school-life__people">
+      {vieScolaire.map(({ nom, fonction }) => (
+        <div class="card member member--large">
+          <span class="avatar" aria-hidden="true">{initiales(nom)}</span>
+          <div><b>{nom}</b><span>{fonction}</span></div>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section class="section on-ivory grid" style="--top:0px;--bottom:80px;--col:320px;--gap:20px">
+    <div class="voice voice--navy">
+      <span class="script script--rose" style="--fs:30px">Des élèves investis</span>
+      <p>Les élèves s’impliquent dans la vie de l’établissement à travers le Conseil de la Vie Collégienne et le Conseil de la Vie Lycéenne, où sont débattues toutes les questions relatives aux conditions de vie. Ces conseils sont à l’initiative de nombreux projets de solidarité et d’animation.</p>
+    </div>
+    <div class="voice voice--rose">
+      <span class="script" style="--fs:30px">Des parents impliqués</span>
+      <p>Les parents participent à la vie du lycée par l’Association des Parents d’Élèves et son Comité de Gestion, mais aussi par des représentants élus au Conseil d’établissement, au Conseil d’école et à la Commission Hygiène et Sécurité.</p>
+    </div>
+  </section>
+
+  <section id="organigramme" class="section on-sand stack" style="--top:80px;--bottom:96px;--gap:32px">
+    <SectionHead surtitre="ORGANIGRAMME 2025 – 2026" titre="Qui fait quoi au lycée" />
+    <div class="stack">
+      <h3 class="org__official">L’organigramme officiel 2025 – 2026</h3>
+      <div class="org__image"><img src="/images/organigramme-2025-2026.jpg" alt="Organigramme 2025-2026 du Lycée Bonaparte" loading="lazy" /></div>
+      <a class="org__link" href="/images/organigramme-2025-2026.jpg">Ouvrir l’image en grand →</a>
+    </div>
+  </section>
+</Base>
+
+<script>
+  import '../scripts/personnel.js';
+</script>

@@ -1,0 +1,8 @@
+---
+// Vague de transition entre deux sections : couleur du dessus → couleur du dessous.
+const { from, to } = Astro.props;
+---
+
+<svg class="wave" viewBox="0 0 1440 64" preserveAspectRatio="none" aria-hidden="true" style={`--from:var(--${from});--to:var(--${to})`}>
+  <path d="M0 64 C360 0 1080 0 1440 64 Z"></path>
+</svg>

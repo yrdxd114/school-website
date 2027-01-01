@@ -1,0 +1,166 @@
+---
+import Base from '../layouts/Base.astro';
+import Wave from '../components/Wave.astro';
+import SectionHead from '../components/SectionHead.astro';
+import Marquee from '../components/Marquee.astro';
+import contenu from '../data/accueil.json';
+import '../styles/accueil.css';
+
+const { chiffres, histoire, cycles, sections, specialites, orientation, faq } = contenu;
+const derniereAnnee = histoire.length - 1;
+const devise = 'Liberté · Égalité · Fraternité · '.repeat(4).trim();
+---
+
+<Base description="Lycée français de Doha depuis 1976 : de la maternelle à la terminale, un enseignement exigeant, plurilingue et ouvert sur le monde.">
+  <section class="hero on-glow">
+    <div class="hero__text">
+      <span class="script">Cinquante ans d’excellence · 1976 – 2026</span>
+      <h1 class="hero-title" style="--fs:70px">L’excellence pour tous, la réussite de chacun.</h1>
+      <p class="hero__lead">Depuis un demi-siècle, le Lycée Bonaparte dispense un enseignement exigeant, ouvert sur le monde et fidèle aux valeurs de la République, au sein d’un environnement bienveillant, inclusif et résolument plurilingue.</p>
+      <div class="row" style="--gap:14px">
+        <a class="btn btn--square hero__btn" href="/inscriptions/">Découvrir les inscriptions</a>
+        <a class="btn btn--square btn--ghost" href="#campus">Explorer le campus</a>
+      </div>
+    </div>
+    <div class="hero__photo">
+      <img src="/images/facade.webp" alt="Façade du Lycée Bonaparte à West Bay" />
+      <div class="hero__badge"><span>50</span><em>ans</em></div>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div class="stats__grid">
+      {chiffres.map(({ valeur, libelle, note }) => (
+        <button class="stat" type="button" aria-expanded="false">
+          <span class="stat__value">{valeur}</span>
+          <span class="stat__label">{libelle}</span>
+          <span class="stat__note" hidden>{note}</span>
+        </button>
+      ))}
+    </div>
+  </section>
+
+  <Marquee items={[devise]} />
+
+  <section id="nouvelles" class="section on-sand" style="--top:80px;--bottom:88px">
+    <div class="stack news-head">
+      <span class="script">à la une</span>
+      <h2 class="title" style="--fs:46px">Les nouvelles du lycée</h2>
+      <p>Touchez une actualité pour en lire la description ; touchez-la de nouveau pour accéder à l’article complet.</p>
+    </div>
+    <div class="news" id="liste-actualites" aria-live="polite"></div>
+  </section>
+
+  <section id="histoire" class="history on-ivory">
+    <div class="history__col" id="chronologie" style="--gap:20px">
+      <span class="eyebrow">NOTRE HISTOIRE</span>
+      <h2 class="title">Quatre décennies au service de la langue et des valeurs françaises</h2>
+      <div class="row">
+        {histoire.map(({ annee }, i) => (
+          <button class="pill year" type="button" data-switch={i} aria-pressed={String(i === derniereAnnee)}>{annee}</button>
+        ))}
+      </div>
+      {histoire.map(({ titre, texte }, i) => (
+        <div class="card history__card" data-panel={i} hidden={i !== derniereAnnee}><b>{titre}</b><span>{texte}</span></div>
+      ))}
+    </div>
+    <div class="history__col" style="--gap:22px">
+      <span class="eyebrow">NOTRE VISION</span>
+      <img class="history__photo" src="/images/eleves-cour.webp" alt="Deux élèves conversant dans la cour" loading="lazy" />
+      <p class="history__vision">Former des citoyens du monde, rigoureux et lucides, attachés à la Liberté, à l’Égalité et à la Fraternité ; cultiver l’esprit critique et la curiosité intellectuelle ; offrir une éducation plurilingue et interculturelle, ouverte sur la culture du Qatar, sur celle de la France et sur toutes celles qui composent notre communauté.</p>
+      <blockquote class="quote">
+        <span>« L’éducation est l’arme la plus puissante pour changer le monde. »</span>
+        <cite>— Nelson Mandela</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <section id="parcours" class="section on-ivory stack" style="--top:56px;--gap:32px">
+    <SectionHead surtitre="NOS CYCLES" titre="De la maternelle à la terminale, un parcours continu" />
+    <div class="cycles">
+      {cycles.map(({ image, cadrage, titre, ages, texte }) => (
+        <article class="cycle">
+          <img src={image} alt={titre} style={`object-position:${cadrage}`} loading="lazy" />
+          <div class="cycle__body">
+            <h3>{titre}</h3>
+            <span class="cycle__ages">{ages}</span>
+            <p>{texte}</p>
+            <a href="https://lycee-bonaparte.fr/en/un-programme-dexcellence/">Découvrir plus →</a>
+          </div>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <Wave from="ivory" to="sand" />
+  <section id="sections" class="section on-sand stack" style="--top:24px;--gap:32px">
+    <SectionHead surtitre="NOS SECTIONS ET PARCOURS" titre="Plusieurs voies vers l’excellence" />
+    <div class="grid" style="--gap:20px">
+      {sections.map(({ numero, titre, texte }) => (
+        <div class="path"><span class="script">{numero}</span><h3>{titre}</h3><p>{texte}</p></div>
+      ))}
+      <div class="path" id="specialites">
+        <button class="path__toggle" type="button" aria-expanded="false" aria-controls="liste-specialites">
+          <span class="script">4</span>
+          <span class="path__head"><span class="path__title">Les spécialités</span><span class="sign" aria-hidden="true">+</span></span>
+          <span class="path__text">Sept enseignements de spécialité : trois choisis en première, deux conservés en terminale.</span>
+        </button>
+        <div class="grid path__list" id="liste-specialites" style="--gap:10px" hidden>
+          {specialites.map((nom, i) => <div class="specialty"><span>{String(i + 1).padStart(2, '0')}</span><b>{nom}</b></div>)}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <Wave from="sand" to="navy" />
+  <section id="orientation" class="guide on-navy">
+    <div class="guide__text">
+      <span class="script">Après le lycée</span>
+      <h2 class="title">Un guide pour choisir son enseignement supérieur</h2>
+      <p class="lead">Nos lycéens disposent d’un guide d’orientation pour éclairer leurs choix d’études, en France comme à l’étranger.</p>
+      <div class="stack" id="guide-orientation" style="--gap:20px">
+        <div class="row">
+          {orientation.map(({ libelle }, i) => <button class="pill" type="button" data-switch={i} aria-pressed={String(i === 0)}>{libelle}</button>)}
+        </div>
+        {orientation.map(({ texte }, i) => <div class="guide__panel" data-panel={i} hidden={i !== 0}>{texte}</div>)}
+      </div>
+      <a class="btn btn--square btn--white" href="/orientation/">Découvrir l’orientation</a>
+    </div>
+    <img class="guide__photo" src="/images/orientation-projet.jpg" alt="Élève présentant un projet scientifique lors d’un événement du lycée" loading="lazy" />
+  </section>
+  <Wave from="navy" to="sand" />
+
+  <section id="campus" class="campus on-sand">
+    <div class="campus__text">
+      <span class="eyebrow">LE CAMPUS</span>
+      <h2 class="title" style="--fs:40px;line-height:1.12">Un campus ultramoderne au cœur de West Bay</h2>
+      <p class="lead" style="line-height:1.75">Achevé en 2021, l’établissement allie architecture arabo-islamique, salles hexagonales et infrastructures de haut niveau. Fonctionnel et spacieux, il peut accueillir plus de 2 150 élèves, dans un dialogue constant entre les cultures du Qatar et de la France.</p>
+    </div>
+    <a class="campus__video" href="https://lycee-bonaparte.fr/wp-content/uploads/2026/01/copy_15012F24-6D59-4AD7-806B-1C8B0FA3CF0E.mp4?autoplay=1">
+      <img src="/images/auditorium.webp" alt="" loading="lazy" />
+      <span class="campus__play"><svg width="34" height="34" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span>
+      <span class="campus__title">Visiter le campus en vidéo</span>
+      <span class="campus__note">S’ouvre sur le site du lycée</span>
+    </a>
+  </section>
+
+  <Wave from="sand" to="ivory" />
+  <section class="faq">
+    <div class="faq__intro">
+      <span class="eyebrow">QUESTIONS FRÉQUENTES</span>
+      <h2 class="title">Vos questions, nos réponses</h2>
+      <p class="lead" style="font-size:16px">Une interrogation demeure ? Notre équipe se tient à votre disposition.</p>
+      <a class="btn btn--square btn--navy" href="/contact/">Nous écrire</a>
+      <img src="/images/eleves-jardin.webp" alt="Élèves courant dans le jardin" loading="lazy" />
+    </div>
+    <div class="faq__list">
+      {faq.map(({ question, reponse }) => (
+        <details class="faq__item" name="faq"><summary>{question}</summary><p>{reponse}</p></details>
+      ))}
+    </div>
+  </section>
+</Base>
+
+<script>
+  import '../scripts/accueil.js';
+</script>

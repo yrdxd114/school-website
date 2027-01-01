@@ -1,0 +1,185 @@
+---
+import Base from '../layouts/Base.astro';
+import Wave from '../components/Wave.astro';
+import SectionHead from '../components/SectionHead.astro';
+import Marquee from '../components/Marquee.astro';
+import contenu from '../data/vie.json';
+import clubs from '../data/clubs.json';
+import '../styles/vie.css';
+
+const { installations, sports, concours, evenements } = contenu;
+const deuxChiffres = (n) => String(n).padStart(2, '0');
+
+const raccourcis = [
+  ['#communaute', 'Communauté'],
+  ['#installations', 'Installations'],
+  ['#academie', 'Académie Bonaparte'],
+  ['#concours', 'Concours'],
+  ['#evenements', 'Événements'],
+  ['#voyages', 'Voyages scolaires'],
+];
+const filtres = [
+  ['Tout', 'Tout'],
+  ['SPORT', 'Sport'],
+  ['APPRENTISSAGE', 'Apprentissage'],
+  ['VIE QUOTIDIENNE', 'Vie quotidienne'],
+];
+const podium = [
+  { rang: 2, image: 'academie-medaillees.jpg', alt: 'Lycéennes montrant leurs médailles sur un podium', legende: 'Médaillées' },
+  { rang: 1, image: 'academie-champions.jpg', alt: 'Équipe de football victorieuse avec trophée et médailles', legende: 'Champions' },
+  { rang: 3, image: 'academie-tennis-de-table.jpg', alt: 'Élève en maillot Académie Bonaparte jouant au tennis de table', legende: 'Tennis de table' },
+];
+---
+
+<Base titre="Vie au lycée" description="Communauté, installations, Académie Bonaparte, clubs, concours, événements et voyages scolaires du Lycée Bonaparte de Doha.">
+  <section class="section on-glow stack" style="--top:88px;--bottom:80px;--gap:22px">
+    <span class="script">Au quotidien</span>
+    <h1 class="hero-title">Vie au lycée</h1>
+    <p class="lead" style="max-width:660px;font-size:18px">Apprendre, partager, s’épanouir : au Lycée Bonaparte, chaque journée est l’occasion de découvrir, de se dépasser et de créer des souvenirs.</p>
+    <div class="row shortcuts">
+      {raccourcis.map(([url, libelle]) => <a href={url}>{libelle}</a>)}
+    </div>
+  </section>
+
+  <section id="communaute" class="community on-ivory">
+    <div class="community__photos">
+      <img class="community__one" src="/images/eleves-cour.webp" alt="Deux élèves conversant" />
+      <img class="community__two" src="/images/eleves-terrain.webp" alt="Élèves réunis sur le terrain" />
+      <img class="community__three" src="/images/cycle-college.jpg" alt="Élèves du collège" />
+      <div class="community__badge tilt"><span>75</span><small>nationalités</small></div>
+    </div>
+    <div class="community__text">
+      <span class="eyebrow">COMMUNAUTÉ</span>
+      <h2 class="title" style="--fs:46px;line-height:1.08">Un monde en miniature, rassemblé à Doha</h2>
+      <p class="lead" style="line-height:1.75">Plus de 75 nationalités se côtoient chaque jour dans le respect et la curiosité de l’autre, guidées par des enseignants expérimentés, issus de nombreux horizons et spécialistes de leurs disciplines.</p>
+      <div class="grid" style="--col:200px">
+        <div class="tile tile--navy"><b>Enseignants expérimentés</b><p>Des équipes pédagogiques de haut niveau, dans de nombreux domaines.</p></div>
+        <div class="tile tile--rose"><b>Clubs et comités</b><p>De nombreux clubs et comités qui gardent la communauté active toute l’année.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <Wave from="ivory" to="sand" />
+  <section id="installations" class="section on-sand stack" style="--top:24px;--bottom:88px;--gap:28px">
+    <SectionHead surtitre="INSTALLATIONS" titre="Des lieux pensés pour apprendre et s’épanouir" taille={46} />
+    <div class="row" id="filtres-lieux">
+      {filtres.map(([categorie, libelle], i) => <button class="pill" type="button" data-category={categorie} aria-pressed={String(i === 0)}>{libelle}</button>)}
+    </div>
+    <div class="places">
+      {installations.map(({ categorie, titre, texte, image, large }, i) => (
+        <div
+          class:list={['place', { 'place--wide': large, 'place--photo': image, 'place--sport': categorie === 'SPORT', 'place--daily': categorie === 'VIE QUOTIDIENNE' }]}
+          data-category={categorie}
+        >
+          {image && <div class="place__photo"><img src={image} alt="" loading="lazy" /></div>}
+          <span class="place__number" aria-hidden="true">{deuxChiffres(i + 1)}</span>
+          <span class="place__tag">{categorie}</span>
+          <h3>{titre}</h3>
+          <p>{texte}</p>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <Wave from="sand" to="navy" />
+  <section id="academie" class="academy on-navy">
+    <div class="academy__top">
+      <div class="academy__text">
+        <img class="academy__logo" src="/images/logo-academie.jpg" alt="Logo de l’Académie Bonaparte" loading="lazy" />
+        <span class="script">L’esprit d’équipe</span>
+        <h2 class="title" style="--fs:46px;line-height:1.08">L’Académie Bonaparte</h2>
+        <p class="lead" style="max-width:520px;line-height:1.75">Sport et art se rencontrent ici : nos élèves se mesurent dans d’innombrables disciplines sportives, mais s’expriment aussi à travers des activités artistiques, du théâtre à la musique, avec un même esprit : se dépasser, créer ensemble et représenter fièrement le lycée.</p>
+        <a class="btn btn--square btn--white" href="/academie/">Découvrir l’Académie Bonaparte →</a>
+      </div>
+      <div class="podium">
+        {podium.map(({ rang, image, alt, legende }) => (
+          <figure class={`podium__step podium__step--${rang}`}>
+            <div class="podium__photo"><img src={`/images/${image}`} alt={alt} loading="lazy" /><figcaption>{legende}</figcaption></div>
+            <div class="podium__rank">{rang}</div>
+          </figure>
+        ))}
+      </div>
+    </div>
+    <Marquee items={[...sports, ...sports].map((sport) => `${sport} ·`)} espace={34} marge={18} />
+  </section>
+
+  <Wave from="navy" to="sand" />
+  <section id="clubs" class="section on-sand stack" style="--top:24px;--bottom:80px;--gap:32px">
+    <SectionHead surtitre="CLUBS" titre="Chacun sa passion, tous ensemble" taille={46} texte="Onze clubs pour débattre, créer, jouer, chanter et s’engager. Choisissez un club pour découvrir ce qui s’y passe." />
+    <div class="clubs" id="choix-club">
+      <div class="clubs__list">
+        {clubs.map(({ nom, image, cadrage, fond }, i) => (
+          <button class="club" type="button" data-switch={i} aria-pressed={String(i === 0)}>
+            <span class="club__logo" style={`background:${fond}`}><img src={image} alt="" style={`object-fit:${cadrage}`} loading="lazy" /></span>
+            <span class="club__name">{nom}</span>
+          </button>
+        ))}
+      </div>
+      <div class="clubs__panel">
+        {clubs.map(({ slug, nom, texte, programme, image, cadrage, fond }, i) => (
+          <div class="clubs__detail" data-panel={i} hidden={i !== 0}>
+            <img src={image} alt="" style={`object-fit:${cadrage};background:${fond}`} loading="lazy" />
+            <span class="script script--rose" style="--fs:30px">Le club</span>
+            <h3>{nom}</h3>
+            <p>{texte}</p>
+            <div class="clubs__program"><b>Au programme :</b> {programme}</div>
+            <div class="clubs__hours"><b>Horaires et lieu :</b> communiqués par le club.</div>
+            <a class="btn btn--square" href={`/clubs/${slug}/`}>Pour plus d’informations →</a>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <Wave from="sand" to="ivory" />
+  <section id="concours" class="section on-ivory stack" style="--top:24px;--gap:28px">
+    <SectionHead surtitre="CONCOURS" titre="Se mesurer, créer, convaincre" />
+    <div class="contests" id="choix-concours">
+      <div class="contests__tiles">
+        {concours.map(({ libelle, couleur, photo }, i) => (
+          <button class="contest-tile" type="button" data-switch={i} aria-pressed={String(i === 0)} style={`--color:${couleur};--photo:url(${photo})`}>
+            <span>{deuxChiffres(i + 1)}</span><b>{libelle}</b>
+          </button>
+        ))}
+      </div>
+      <div class="contests__card" style={`background:${concours[0].couleur}`}>
+        {concours.map(({ titre, texte }, i) => (
+          <div class="contests__detail" data-panel={i} hidden={i !== 0}>
+            <span class="contests__number" aria-hidden="true">{deuxChiffres(i + 1)}</span>
+            <span class="contests__count">CONCOURS {deuxChiffres(i + 1)} / {deuxChiffres(concours.length)}</span>
+            <div class="stack" style="--gap:14px"><h3>{titre}</h3><p>{texte}</p></div>
+          </div>
+        ))}
+        <div class="row contests__nav">
+          <button class="arrow arrow--light" style="--size:48px" type="button" data-step="-1" aria-label="Précédent">←</button>
+          <button class="arrow arrow--light arrow--fill" style="--size:48px" type="button" data-step="1" aria-label="Suivant">→</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <Wave from="ivory" to="sand" />
+  <section id="evenements" class="section on-sand stack" style="--top:24px;--bottom:96px;--gap:36px">
+    <SectionHead surtitre="ÉVÉNEMENTS" titre="Des moments qui rassemblent" taille={46} />
+    <div class="grid" style="--gap:26px">
+      {evenements.map(({ titre, texte }) => <div class="event tilt"><h3>{titre}</h3><p>{texte}</p></div>)}
+    </div>
+  </section>
+
+  <Wave from="sand" to="navy" />
+  <section id="voyages" class="section on-navy stack" style="--top:24px;--bottom:96px;--gap:28px">
+    <div class="stack" style="max-width:780px">
+      <span class="script">S’ouvrir au monde</span>
+      <h2 class="title" style="--fs:46px;line-height:1.08">Voyages scolaires</h2>
+      <p class="lead">Chaque année, nos élèves partent à la découverte du monde. Feuilletez les carnets de voyage de chaque classe.</p>
+    </div>
+    <div class="row" id="annees-voyages"></div>
+    <div class="shelf"><div class="shelf__items" id="carnets" aria-live="polite"></div></div>
+    <div id="carnet-ouvert"></div>
+  </section>
+</Base>
+
+<script>
+  import '../scripts/vie.js';
+  import '../scripts/voyages.js';
+</script>

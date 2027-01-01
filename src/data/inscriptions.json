@@ -1,0 +1,72 @@
+{
+  "etapes": [
+    "Contact",
+    "Dossier",
+    "Test",
+    "Modalités",
+    "Arrivée"
+  ],
+  "documents": [
+    "Passeport de l’élève en cours de validité",
+    "Passeport des responsables",
+    "Certificat de scolarité de l’école de provenance",
+    "Bulletins scolaires de l’année en cours et de l’année précédente",
+    "Carnet de vaccination de l’élève",
+    "QID recto verso de l’élève et des parents",
+    "Livret de famille ou acte de naissance de l’élève",
+    "Acte de mariage des parents",
+    "Attestation de l’employeur du responsable précisant si les frais de scolarité sont pris en charge par l’entreprise ou non (en cas d’inactivité professionnelle : attestation sur l’honneur de l’emploi au Qatar)"
+  ],
+  "liens": [
+    {
+      "titre": "Règlement financier",
+      "url": "/documents/reglement-financier.pdf"
+    },
+    {
+      "titre": "Grilles de tarifs 2026 – 2027",
+      "url": "/documents/tarifs-2026-2027.pdf"
+    },
+    {
+      "titre": "Calendrier des inscriptions et pré-inscriptions 2026 – 2027",
+      "url": "/documents/calendrier-inscriptions-2026-2027.pdf"
+    }
+  ],
+  "raisons": [
+    {
+      "numero": "01",
+      "cle": "50 ans",
+      "titre": "Cinquante ans d’éducation française",
+      "texte": "Un demi-siècle d’exigence et de transmission à Doha, que le lycée célèbre cette année."
+    },
+    {
+      "numero": "02",
+      "cle": "75 nationalités",
+      "titre": "Une communauté ouverte sur le monde",
+      "texte": "Une diversité d’origines qui nourrit chaque classe et ouvre les esprits."
+    },
+    {
+      "numero": "03",
+      "cle": "6 langues",
+      "titre": "Un environnement pluriculturel",
+      "texte": "Six langues enseignées : la maîtrise des langues est un atout pour toute la vie."
+    },
+    {
+      "numero": "04",
+      "cle": "99 %",
+      "titre": "De réussite au brevet et au baccalauréat",
+      "texte": "Un accompagnement exigeant qui mène les élèves au succès aux examens."
+    },
+    {
+      "numero": "05",
+      "cle": "Maternelle → Terminale",
+      "titre": "Un parcours complet",
+      "texte": "Sections européenne et internationale, baccalauréat français international, guide d’orientation et conventions avec des universités pour préparer l’enseignement supérieur."
+    },
+    {
+      "numero": "06",
+      "cle": "Clubs · Académie · Voyages",
+      "titre": "Une vie de lycée riche",
+      "texte": "Clubs, Académie Bonaparte, voyages scolaires, installations sportives et artistiques : on y apprend aussi en dehors de la classe."
+    }
+  ]
+}

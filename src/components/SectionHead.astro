@@ -1,0 +1,10 @@
+---
+// Titre de section : surtitre rouge, grand titre et texte facultatif.
+const { surtitre, titre, texte, taille = 44, largeur = 760, ecart = 12 } = Astro.props;
+---
+
+<div class="stack" style={`--gap:${ecart}px;max-width:${largeur}px`}>
+  <span class="eyebrow">{surtitre}</span>
+  <h2 class="title" style={`--fs:${taille}px;${taille === 46 ? 'line-height:1.08' : ''}`}>{titre}</h2>
+  {texte && <p class="lead" style="font-size:17px">{texte}</p>}
+</div>

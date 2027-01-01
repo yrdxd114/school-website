@@ -1,0 +1,153 @@
+{
+  "direction": [
+    {
+      "nom": "Bruno Asselin",
+      "fonction": "Proviseur du Lycée Bonaparte",
+      "photo": "/images/direction-bruno-asselin.jpg"
+    },
+    {
+      "nom": "Nadia Sinane",
+      "fonction": "Directrice administrative et financière",
+      "photo": "/images/direction-nadia-sinane.jpg"
+    },
+    {
+      "nom": "Jérôme Degrave",
+      "fonction": "Proviseur adjoint",
+      "photo": "/images/direction-jerome-degrave.jpg"
+    },
+    {
+      "nom": "Matthieu Conan",
+      "fonction": "Directeur Élémentaire",
+      "photo": "/images/direction-matthieu-conan.jpg"
+    },
+    {
+      "nom": "Muriel Pepin",
+      "fonction": "Directrice Maternelle / CP",
+      "photo": "/images/direction-muriel-pepin.jpg"
+    }
+  ],
+  "administration": [
+    {
+      "nom": "Aroua Yacoubi",
+      "fonction": "Assistante du Proviseur"
+    },
+    {
+      "nom": "Valérie Pakhomoff",
+      "fonction": "Assistante de Direction Secondaire"
+    },
+    {
+      "nom": "Céline Duten",
+      "fonction": "Assistante de Direction Primaire"
+    },
+    {
+      "nom": "Hélène Van Pevenage",
+      "fonction": "Agent d’accueil"
+    },
+    {
+      "nom": "Sarah Faure",
+      "fonction": "Déléguée Permanente au Comité de Gestion"
+    },
+    {
+      "nom": "Cindy Calvi",
+      "fonction": "Responsable des Ressources Humaines"
+    },
+    {
+      "nom": "Camille Bidaut",
+      "fonction": "Assistant en Ressources Humaines"
+    },
+    {
+      "nom": "Noor Mohammed Sabit",
+      "fonction": "Facility Manager"
+    },
+    {
+      "nom": "Habiba Mantri",
+      "fonction": "Intendante"
+    },
+    {
+      "nom": "Jessica Gardette",
+      "fonction": "Responsable des Admissions"
+    },
+    {
+      "nom": "Christelle Guyon",
+      "fonction": "Responsable Communication"
+    },
+    {
+      "nom": "Amine El Moueffeq",
+      "fonction": "Chargé des Relations Extérieures et des activités liées à la vie au Lycée"
+    },
+    {
+      "nom": "Karim Fergague",
+      "fonction": "Chargé des Relations Extérieures"
+    },
+    {
+      "nom": "Karima Ferchichi",
+      "fonction": "Responsable Comptabilité Générale"
+    },
+    {
+      "nom": "Lamia Asmar",
+      "fonction": "Gestionnaire Comptabilité Fournisseurs et Dépenses"
+    },
+    {
+      "nom": "Anisa Sabri",
+      "fonction": "Assistante Comptable"
+    },
+    {
+      "nom": "Alexandra Conan",
+      "fonction": "Gestionnaire comptabilité Famille et Recettes"
+    },
+    {
+      "nom": "Salwa Labben",
+      "fonction": "Assistante Administratif et Financier"
+    },
+    {
+      "nom": "Hussain Shaikh",
+      "fonction": "Technicien informatique"
+    },
+    {
+      "nom": "Azhar Shaikh",
+      "fonction": "Responsable informatique"
+    },
+    {
+      "nom": "Fatma Hamadi",
+      "fonction": "Psychologue Scolaire Primaire, Référente Inclusion"
+    },
+    {
+      "nom": "Stéphanie Dumas",
+      "fonction": "Psychologue Scolaire Secondaire"
+    },
+    {
+      "nom": "Nouhad Bouzerda",
+      "fonction": "Infirmière"
+    },
+    {
+      "nom": "Cynthia Jreijiri",
+      "fonction": "Infirmière"
+    },
+    {
+      "nom": "Joséphine Bou Akar",
+      "fonction": "Infirmière"
+    },
+    {
+      "nom": "Safouen Chaabouni",
+      "fonction": "Directeur de l’Académie Bonaparte"
+    },
+    {
+      "nom": "Fatima Boussely",
+      "fonction": "Responsable Centre de Loisirs"
+    },
+    {
+      "nom": "Leïla Benmebarek",
+      "fonction": "Assistante de l’Académie Bonaparte"
+    }
+  ],
+  "vieScolaire": [
+    {
+      "nom": "Alissa Bouhriz",
+      "fonction": "CPE Collège"
+    },
+    {
+      "nom": "Christophe Mathis",
+      "fonction": "CPE 3ème et Lycée, Personnel Ressource en Information et Orientation (PRIO)"
+    }
+  ]
+}

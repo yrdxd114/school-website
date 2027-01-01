@@ -1,0 +1,101 @@
+[
+  {
+    "slug": "mun",
+    "nom": "MUN",
+    "texte": "Les élèves endossent le rôle de diplomates et débattent des grands enjeux du monde, en simulant les travaux de l’ONU.",
+    "programme": "préparation de résolutions, débats, art oratoire.",
+    "image": "/images/club-mun.jpg",
+    "cadrage": "contain",
+    "fond": "#FFFFFF"
+  },
+  {
+    "slug": "media",
+    "nom": "Média",
+    "texte": "Un club pour informer la communauté : articles, reportages, photographies et vidéos.",
+    "programme": "recherche d’idées, écriture, prise de vue, montage.",
+    "image": "/images/club-media.jpg",
+    "cadrage": "cover",
+    "fond": "#8E2362"
+  },
+  {
+    "slug": "maquette",
+    "nom": "Maquette",
+    "texte": "Les élèves imaginent, dessinent et construisent des maquettes, de l’idée jusqu’au modèle fini.",
+    "programme": "conception, fabrication, présentation de projets.",
+    "image": "/images/club-maquette.jpg",
+    "cadrage": "cover",
+    "fond": "#14264B"
+  },
+  {
+    "slug": "finance",
+    "nom": "Finance",
+    "texte": "Une initiation à l’économie, à la bourse et à la gestion d’un budget.",
+    "programme": "simulations, études de cas, discussions d’actualité.",
+    "image": "/images/club-finance.jpg",
+    "cadrage": "cover",
+    "fond": "#11106B"
+  },
+  {
+    "slug": "cinema",
+    "nom": "Club cinéma",
+    "texte": "Un lieu pour voir, analyser et discuter des films, et pourquoi pas pour en créer.",
+    "programme": "projections, débats, projets de création.",
+    "image": "/images/club-cinema.jpg",
+    "cadrage": "cover",
+    "fond": "#FFFFFF"
+  },
+  {
+    "slug": "maths-en-jeans",
+    "nom": "Maths en Jeans",
+    "texte": "Des élèves mènent une véritable recherche mathématique autour d’un problème ouvert, comme de jeunes chercheurs.",
+    "programme": "recherche en équipe, hypothèses, présentation des résultats.",
+    "image": "/images/club-maths-en-jeans.jpg",
+    "cadrage": "contain",
+    "fond": "#ECDCC2"
+  },
+  {
+    "slug": "bonap-games",
+    "nom": "Bonap Games",
+    "texte": "Le club des jeux de société : stratégie, coopération et convivialité.",
+    "programme": "parties, découverte de nouveaux jeux, tournois amicaux.",
+    "image": "/images/club-bonap-games.jpg",
+    "cadrage": "cover",
+    "fond": "#1A1A1A"
+  },
+  {
+    "slug": "manga",
+    "nom": "Club manga",
+    "texte": "Pour les passionnés de manga et de culture japonaise.",
+    "programme": "lectures, dessin, discussions et découvertes.",
+    "image": "/images/club-manga.jpg",
+    "cadrage": "cover",
+    "fond": "#2A2A2A"
+  },
+  {
+    "slug": "solidarite",
+    "nom": "Club solidarité",
+    "texte": "Des élèves engagés qui mènent des actions solidaires au sein du lycée et au-delà.",
+    "programme": "organisation d’actions, collectes, sensibilisation.",
+    "image": "/images/club-solidarite.jpg",
+    "cadrage": "cover",
+    "fond": "#14264B"
+  },
+  {
+    "slug": "elles-bougent",
+    "nom": "Elles bougent",
+    "texte": "Un club qui encourage les filles à découvrir les métiers scientifiques et techniques.",
+    "programme": "rencontres, découvertes, modèles inspirants.",
+    "image": "/images/club-elles-bougent.jpg",
+    "cadrage": "cover",
+    "fond": "#14264B"
+  },
+  {
+    "slug": "chorale",
+    "nom": "Club chorale",
+    "texte": "Chanter ensemble, pour le plaisir de la musique et de la scène.",
+    "programme": "répétitions, travail vocal, concerts.",
+    "image": "/images/club-chorale.jpg",
+    "cadrage": "cover",
+    "fond": "#0E1B38"
+  }
+]

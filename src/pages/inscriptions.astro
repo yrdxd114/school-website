@@ -1,0 +1,119 @@
+---
+import Base from '../layouts/Base.astro';
+import contenu from '../data/inscriptions.json';
+import '../styles/inscriptions.css';
+
+const { etapes, documents, liens, raisons } = contenu;
+---
+
+<Base titre="Inscriptions" description="Les cinq étapes pour inscrire votre enfant au Lycée Bonaparte de Doha, les tarifs et le calendrier.">
+  <section class="inscr-hero">
+    <span class="script script--rose" style="--fs:32px">Rejoindre la famille Bonaparte</span>
+    <h1 class="hero-title" style="--fs:64px">Inscriptions</h1>
+    <p>Cinq étapes simples, de la première prise de contact à la rentrée.</p>
+    <div class="row">
+      <a class="btn" href="#procedure">Commencer les démarches →</a>
+      <a class="btn btn--ghost" href="#pourquoi">Pourquoi Bonaparte ?</a>
+      <a class="btn btn--ghost" href="#liens">Tarifs et calendrier</a>
+    </div>
+  </section>
+
+  <section id="procedure" class="section on-sand" style="--top:48px;--bottom:28px">
+    <div class="titled-line section-line">
+      <h2 class="title" style="--fs:40px">La procédure en 5 étapes</h2><span class="script" style="--fs:28px">pas à pas</span>
+    </div>
+    <div class="steps" id="etapes">
+      <div class="steps__main">
+        <div class="steps__tabs">
+          {etapes.map((libelle, i) => (
+            <button class:list={['step-tab', { 'is-done': i === 0 }]} type="button" data-switch={i} aria-pressed={String(i === 0)}>
+              <span>{i + 1}</span><span>{libelle}</span>
+            </button>
+          ))}
+        </div>
+        <div class="steps__panels">
+          <div data-panel="0">
+            <span class="steps__count">ÉTAPE 1 SUR 5</span>
+            <h3>Prendre contact</h3>
+            <p>Une question, un renseignement à obtenir ? Contactez-nous avant de commencer les démarches.</p>
+            <a class="btn" href="/contact/">Nous contacter →</a>
+          </div>
+          <div data-panel="1" hidden>
+            <span class="steps__count">ÉTAPE 2 SUR 5</span>
+            <h3>Préparer le dossier sur Eduka</h3>
+            <p>Le dossier d’inscription se constitue en ligne, sur la plateforme Eduka.</p>
+            <div class="row">
+              <button class="btn btn--outline" id="voir-documents" type="button" aria-expanded="false" aria-controls="documents">Afficher les documents à fournir ({documents.length})</button>
+              <button class="btn btn--navy" type="button" data-simulation="Eduka">Accéder à Eduka →</button>
+            </div>
+            <ul class="grid documents" id="documents" style="--gap:8px" hidden>
+              {documents.map((texte) => <li><span aria-hidden="true">✓</span>{texte}</li>)}
+            </ul>
+          </div>
+          <div data-panel="2" hidden>
+            <span class="steps__count">ÉTAPE 3 SUR 5</span>
+            <h3>Temps d’échange et test de positionnement</h3>
+            <p>Une fois le dossier déposé, l’établissement organise un temps d’échange avec la famille ainsi qu’un test de positionnement pour l’élève.</p>
+          </div>
+          <div data-panel="3" hidden>
+            <span class="steps__count">ÉTAPE 4 SUR 5</span>
+            <h3>Modalités</h3>
+            <p>Règlement financier, tarifs et calendrier : tout est réuni juste en dessous.</p>
+            <a class="btn btn--sand" href="#liens">Voir les documents ↓</a>
+          </div>
+          <div data-panel="4" hidden>
+            <span class="steps__count">ÉTAPE 5 SUR 5</span>
+            <h3>Confirmation, paiement et arrivée</h3>
+            <p>L’inscription est confirmée, les frais de scolarité sont réglés, puis l’élève fait son arrivée au lycée Bonaparte.</p>
+          </div>
+        </div>
+        <div class="row">
+          <button class="arrow" type="button" data-step="-1" aria-label="Étape précédente">←</button>
+          <button class="arrow arrow--fill" type="button" data-step="1" aria-label="Étape suivante">→</button>
+        </div>
+      </div>
+      <div class="steps__photo"><img src="/images/eleve-peinture.webp" alt="Une élève souriante, les mains peintes" /></div>
+    </div>
+  </section>
+
+  <section id="liens" class="section on-sand" style="--top:8px;--bottom:48px">
+    <div class="grid">
+      {liens.map(({ titre, url }) => (
+        <a class="pdf-link" href={url} target="_blank" rel="noopener"><span>{titre}</span><span class="pdf-link__tag">PDF ↗</span></a>
+      ))}
+    </div>
+  </section>
+
+  <section id="pourquoi" class="section on-ivory" style="--top:52px;--bottom:64px">
+    <div class="titled-line section-line">
+      <h2 class="title" style="--fs:40px">Pourquoi choisir Bonaparte ?</h2><span class="script" style="--fs:28px">six raisons</span>
+    </div>
+    <div id="raisons">
+      <div class="row reasons" style="--gap:8px">
+        {raisons.map(({ numero, cle }, i) => (
+          <button class="pill reason" type="button" data-switch={i} aria-pressed={String(i === 0)}><span>{numero}</span>{cle}</button>
+        ))}
+      </div>
+      {raisons.map(({ cle, titre, texte }, i) => (
+        <div class="reason-card" data-panel={i} hidden={i !== 0}><b>{cle}</b><div><h3>{titre}</h3><p>{texte}</p></div></div>
+      ))}
+    </div>
+  </section>
+</Base>
+
+<script>
+  import { setupSwitcher } from '../lib/dom.js';
+
+  const steps = document.querySelector('#etapes');
+  const tabs = steps.querySelectorAll('.step-tab');
+  setupSwitcher(steps, (current) => tabs.forEach((tab, i) => tab.classList.toggle('is-done', i <= current)));
+  setupSwitcher(document.querySelector('#raisons'));
+
+  const toggle = document.querySelector('#voir-documents');
+  const list = document.querySelector('#documents');
+  toggle.addEventListener('click', () => {
+    list.hidden = !list.hidden;
+    toggle.setAttribute('aria-expanded', String(!list.hidden));
+    toggle.textContent = `${list.hidden ? 'Afficher' : 'Masquer'} les documents à fournir (${list.children.length})`;
+  });
+</script>

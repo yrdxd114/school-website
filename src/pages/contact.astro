@@ -1,0 +1,32 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../config/site.js';
+import '../styles/contact.css';
+---
+
+<Base titre="Contactez-nous" description="Écrire au secrétariat du Lycée Bonaparte de Doha, adresse et téléphone.">
+  <section class="contact">
+    <div class="contact__info">
+      <h1>Contactez-nous</h1>
+      <p class="lead">Notre secrétariat vous répond dans les meilleurs délais.</p>
+      <address>Al Intisar Street<br />BP 6110, Doha, Qatar<br />{site.telephone}</address>
+      <a href="https://lycee-bonaparte.fr/en/contact-us/">Page de contact du lycée</a>
+    </div>
+    <form class="card contact__form" id="contact">
+      <label for="nom">Nom et prénom</label>
+      <input id="nom" name="name" type="text" required maxlength="120" autocomplete="name" />
+      <label for="email">Adresse électronique</label>
+      <input id="email" name="email" type="email" required maxlength="200" autocomplete="email" />
+      <label for="message">Votre message</label>
+      <textarea id="message" name="message" rows="5" required maxlength="4000"></textarea>
+      <!-- Piège à robots : invisible pour les visiteurs. -->
+      <input class="visually-hidden" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" />
+      <button class="btn btn--square" type="submit">Envoyer</button>
+      <span class="form-message" role="alert" hidden></span>
+    </form>
+  </section>
+</Base>
+
+<script>
+  import '../scripts/contact.js';
+</script>

@@ -1,0 +1,41 @@
+{
+  "familles": [
+    "Sport",
+    "Arts",
+    "Technologie",
+    "Culture",
+    "Musique"
+  ],
+  "elite": [
+    {
+      "categorie": "U10",
+      "coach": "M. Yassine Djouz"
+    },
+    {
+      "categorie": "U12",
+      "coach": "M. Enzo Belloteau"
+    },
+    {
+      "categorie": "U14",
+      "coach": "M. Guillaume Hannus"
+    },
+    {
+      "categorie": "U16",
+      "coach": "M. Ayoub Meziane"
+    },
+    {
+      "categorie": "U18",
+      "coach": "M. Guillaume Hannus et M. Enzo Belloteau"
+    }
+  ],
+  "regles": [
+    "Le calendrier de l’Académie suit celui du lycée : pas d’activités pendant les vacances et les jours fériés.",
+    "Les places sont limitées dans chaque club : premier arrivé, premier inscrit.",
+    "Les parents doivent récupérer leurs enfants à l’heure : aucun retard n’est toléré.",
+    "Chaque élève apporte sa gourde ; des fontaines à eau sont à disposition dans l’établissement.",
+    "Les parents ne peuvent pas assister aux séances d’entraînement.",
+    "Le lycée se réserve le droit d’annuler un club si le nombre d’inscriptions est insuffisant.",
+    "Pour les activités qui suivent directement les cours, une pause déjeuner est assurée jusqu’à 15 h, sous la surveillance d’un membre de l’Académie.",
+    "L’inscription devient définitive dès la deuxième séance. Une désinscription après la séance d’essai se fait le jour même, sur Eduka ou par e-mail."
+  ]
+}

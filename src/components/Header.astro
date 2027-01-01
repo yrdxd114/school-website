@@ -1,0 +1,27 @@
+---
+import { menu, liens, site } from '../config/site.js';
+
+const page = Astro.url.pathname;
+---
+
+<div class="topbar">
+  <span>{site.adresse} · {site.telephone}</span>
+  <div class="topbar__links">
+    <a class="topbar__main" href={liens.pronote} target="_blank" rel="noopener">Espace Pronote</a>
+    <a href={liens.messagerie}>Messagerie du personnel</a>
+    <a href={liens.anglais}>FR | EN</a>
+  </div>
+</div>
+
+<header class="header">
+  <div class="header__logos">
+    <a href="/" aria-label="Accueil"><img src="/images/logo-lycee-bonaparte.png" alt="Lycée Bonaparte" width="437" height="90" /></a>
+    <img src="/images/logo-aefe.png" alt="AEFE, établissement conventionné" width="762" height="381" />
+  </div>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">
+    <span class="menu-toggle__bars" aria-hidden="true"></span><span class="menu-toggle__label">Menu</span>
+  </button>
+  <nav class="nav" id="menu" aria-label="Menu principal">
+    {menu.map(({ url, libelle, style }) => <a class={style} href={url} aria-current={url === page ? 'page' : undefined}>{libelle}</a>)}
+  </nav>
+</header>
